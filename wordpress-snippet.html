@@ -1,0 +1,135 @@
+<!-- CDSMP pre-registration — paste into a WordPress "Custom HTML" block.
+     Classes are edited in classes.js on GitHub; this block loads them from https://yekaterina-taylor.github.io/CDSMP/ -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="https://yekaterina-taylor.github.io/CDSMP/wp-embed.css">
+<div id="cdsmp">
+<section class="hero">
+  <div class="wrap">
+    <h1 class="hero-q">Are you living with
+      <span class="hero-conditions">diabetes, high blood pressure,<br>
+      depression, arthritis, obesity, or asthma?</span>
+    </h1>
+    <p class="hero-sub">Do you want to improve your health?</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap band-inner">
+    <div>
+      <h2 class="band-title">Join a free 6-week Chronic Disease Self-Management Program</h2>
+      <p class="band-hosted">Classes on Zoom and in person</p>
+      <a href="#classes" class="btn btn-yellow">See upcoming classes</a>
+    </div>
+    <div class="badge" role="note">
+      <strong>Complete the program &amp; receive a $10 gift card!</strong>
+      <em>Available to the first 350 eligible participants</em>
+    </div>
+  </div>
+</section>
+<section class="info" id="about">
+  <div class="info-left">
+    <h3 class="tab">Eligibility</h3>
+    <div class="info-body">
+      <p>Anyone <b>living with one or more chronic physical or mental health conditions</b>
+        (e.g., diabetes, hypertension, depression, arthritis, asthma) <b>AND</b> who is either:</p>
+      <ul>
+        <li><b>60 years of age or older</b>, or</li>
+        <li><b>Under 60 years of age and living with a disability.</b></li>
+      </ul>
+    </div>
+    <h3 class="tab">Program Benefits</h3>
+    <div class="info-body">
+      <ul class="benefits">
+        <li>Communicate more effectively with healthcare providers, friends, and family</li>
+        <li>Manage difficult emotions (fear, frustration, and depression)</li>
+        <li>Manage pain, fatigue, and stress</li>
+        <li>Increase physical activity safely</li>
+        <li>Learn healthier food choices</li>
+        <li>Help get access to resources</li>
+        <li>Make friends &amp; get support</li>
+        <li>Improve sleep</li>
+        <li>Prevent falls</li>
+      </ul>
+    </div>
+  </div>
+  <aside class="info-right">
+    <p class="open-title">2027 Registration<br><span>open to the public!</span></p>
+    <hr>
+    <p class="reserve">Questions? Reserve by phone or email:</p>
+    <p class="contact"><a href="tel:+12033616642">(203) 361-6642</a></p>
+    <p class="contact small"><a href="mailto:Portia.Howard@monitormyhealth.org">Portia.Howard@monitormyhealth.org</a></p>
+    <hr>
+    <p class="about-org">Monitor My Health is a Connecticut-based 501(c)(3) nonprofit organization dedicated to providing evidence-based health promotion services for families across Connecticut.</p>
+  </aside>
+</section>
+<section class="classes" id="classes">
+  <div class="wrap">
+    <h2 class="section-title">Upcoming classes</h2>
+    <p class="section-sub">Each class meets once a week for 6 weeks. Choose the one that fits your schedule and pre-register to save your spot.</p>
+    <div class="class-grid" id="classGrid"><!-- filled from classes.js --></div>
+  </div>
+</section>
+<section class="register" id="register">
+  <div class="wrap register-inner">
+    <div class="register-intro">
+      <h2 class="section-title light">Pre-register</h2>
+      <p>Fill out this short form and we'll contact you to confirm your spot and send class details.</p>
+      <p>Prefer the phone? Call <a href="tel:+12033616642">(203) 361-6642</a>.</p>
+    </div>
+    <form id="regForm" class="reg-form" novalidate>
+      <div class="field full">
+        <label for="classId">Class *</label>
+        <select id="classId" name="classId" required></select>
+      </div>
+      <div class="field">
+        <label for="fullName">Full name *</label>
+        <input id="fullName" name="fullName" required autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="email">Email *</label>
+        <input id="email" name="email" type="email" required autocomplete="email">
+      </div>
+      <div class="field">
+        <label for="phone">Phone *</label>
+        <input id="phone" name="phone" type="tel" required autocomplete="tel">
+      </div>
+      <div class="field">
+        <label for="town">Town / city</label>
+        <input id="town" name="town" autocomplete="address-level2">
+      </div>
+      <fieldset class="field full">
+        <legend>Which describes you? *</legend>
+        <label class="choice"><input type="radio" name="eligibility" value="60 or older" required> I am 60 or older</label>
+        <label class="choice"><input type="radio" name="eligibility" value="Under 60 with a disability"> I am under 60 and living with a disability</label>
+        <label class="choice"><input type="radio" name="eligibility" value="Not sure"> Not sure</label>
+      </fieldset>
+      <div class="field">
+        <label for="contactPref">Best way to reach you</label>
+        <select id="contactPref" name="contactPref">
+          <option>Phone call</option><option>Text</option><option>Email</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="heardFrom">How did you hear about us?</label>
+        <input id="heardFrom" name="heardFrom">
+      </div>
+      <div class="field full">
+        <label for="notes">Accommodations or anything we should know?</label>
+        <textarea id="notes" name="notes"></textarea>
+      </div>
+      <label class="choice full consent">
+        <input type="checkbox" name="consent" value="yes" required>
+        I agree to be contacted by Monitor My Health about this program. *
+      </label>
+      <!-- spam trap -->
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="className" id="className">
+      <div class="full">
+        <button type="submit" class="btn btn-red">Submit pre-registration</button>
+        <div class="reg-msg" id="regMsg" role="status" aria-live="polite"></div>
+      </div>
+    </form>
+  </div>
+</section>
+</div>
+<script src="https://yekaterina-taylor.github.io/CDSMP/classes.js"></script>
+<script src="https://yekaterina-taylor.github.io/CDSMP/app.js"></script>

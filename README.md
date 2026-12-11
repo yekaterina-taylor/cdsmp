@@ -20,3 +20,8 @@ Until step 4 is done, the form tells people to call instead.
 - `styles.css` – colors and layout
 - `app.js` – builds class cards and sends the form
 - `google-apps-script/Code.gs` – script that writes to the Sheet
+
+## WordPress
+Paste `wordpress-snippet.html` into a **Custom HTML** block on a WordPress page.
+It loads `wp-embed.css`, `classes.js` and `app.js` from the GitHub Pages site, so GitHub Pages must be turned on,
+and class changes made in `classes.js` show up on WordPress automatically.
