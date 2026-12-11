@@ -4,136 +4,244 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Free Chronic Disease Self-Management Program | Monitor My Health</title>
-  <meta name="description" content="Free 6-week Chronic Disease Self-Management Program. Pick a class and pre-register online.">
+  <meta name="description" content="A free 6-week workshop for adults living with diabetes, high blood pressure, depression, arthritis, obesity, asthma and other ongoing conditions. Choose a class and pre-register online.">
+  <meta property="og:title" content="Free 6-Week Chronic Disease Self-Management Program">
+  <meta property="og:description" content="Learn practical tools to feel better day to day. Free, small groups, on Zoom and in person.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
+<!-- SITE-HEADER:START -->
 <header class="topbar">
   <div class="wrap topbar-inner">
-    <a href="#" class="brand">
+    <a href="#" class="brand" aria-label="Monitor My Health home">
       <!-- To use your logo image instead: <img src="logo.png" alt="Monitor My Health"> -->
-      <span class="brand-heart" aria-hidden="true">♥</span>
-      <span class="brand-text"><span>Monitor</span><span class="brand-accent">MyHealth</span></span>
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="#2f7fc1" stroke-width="4"/><path d="M20 30s-9-5.6-9-11.6A4.9 4.9 0 0 1 20 16a4.9 4.9 0 0 1 9 2.4C29 24.4 20 30 20 30z" fill="#e5484d"/></svg>
+      <span class="brand-text">Monitor<span>MyHealth</span></span>
     </a>
-    <nav class="nav">
-      <a href="#about">About</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#program">Program</a>
+      <a href="#eligibility">Who can join</a>
       <a href="#classes">Classes</a>
-      <a href="#register" class="nav-cta">Pre-register</a>
+      <a href="#faq">FAQ</a>
     </nav>
+    <div class="topbar-actions">
+      <a href="tel:+12033616642" class="topbar-phone">(203) 361-6642</a>
+      <a href="#register" class="btn btn-primary btn-sm">Pre-register</a>
+    </div>
   </div>
 </header>
+<!-- SITE-HEADER:END -->
 
+<!-- WP:START -->
 <section class="hero">
-  <div class="wrap">
-    <h1 class="hero-q">Are you living with
-      <span class="hero-conditions">diabetes, high blood pressure,<br>
-      depression, arthritis, obesity, or asthma?</span>
-    </h1>
-    <p class="hero-sub">Do you want to improve your health?</p>
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span>2027 registration is open</p>
+      <h1>Living with a chronic condition? <em>Feel more in control.</em></h1>
+      <p class="lead">A free 6-week workshop for adults living with diabetes, high blood pressure, depression, arthritis, obesity, asthma and other ongoing health conditions.</p>
+      <div class="hero-ctas">
+        <a href="#classes" class="btn btn-primary">See upcoming classes</a>
+        <a href="tel:+12033616642" class="btn btn-ghost">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call (203) 361-6642
+        </a>
+      </div>
+      <ul class="hero-trust">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>100% free</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>On Zoom &amp; in person</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Small, supportive groups</li>
+      </ul>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="hero-panel">
+        <div class="chips">
+          <span>Diabetes</span><span>High blood pressure</span><span>Arthritis</span>
+          <span>Depression</span><span>Asthma</span><span>Obesity</span>
+        </div>
+        <svg class="pulse" viewBox="0 0 400 80" preserveAspectRatio="none"><path d="M0 40h120l14-26 20 52 18-40 12 14h216"/></svg>
+      </div>
+      <div class="next-card" id="nextClass">
+        <p class="next-label">Next class</p>
+        <p class="next-name">Coming soon</p>
+        <p class="next-meta">Call us to hear about new dates</p>
+      </div>
+      <div class="gift">
+        <strong>$10</strong>
+        <span>gift card when you complete the program</span>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="band">
-  <div class="wrap band-inner">
+<section class="stats" aria-label="Program at a glance">
+  <div class="wrap stats-inner">
+    <div><strong>6</strong><span>weekly sessions</span></div>
+    <div><strong>2½ hrs</strong><span>per session</span></div>
+    <div><strong>$0</strong><span>cost to join</span></div>
+    <div><strong>350</strong><span>gift cards for eligible graduates</span></div>
+  </div>
+</section>
+
+<section class="section" id="program">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">How it works</p>
+      <h2>Practical tools, taught by people who understand</h2>
+      <p class="section-sub">The Chronic Disease Self-Management Program is an evidence-based workshop from the Self-Management Resource Center. Each week you'll learn and practice skills for everyday life with a health condition, alongside others going through the same thing.</p>
+    </div>
+    <ol class="steps">
+      <li>
+        <span class="step-num">1</span>
+        <h3>Choose a class</h3>
+        <p>Pick a day and time that fits your schedule, online on Zoom or in person.</p>
+      </li>
+      <li>
+        <span class="step-num">2</span>
+        <h3>Meet once a week</h3>
+        <p>Join a small group for six weekly sessions led by trained facilitators.</p>
+      </li>
+      <li>
+        <span class="step-num">3</span>
+        <h3>Build your own plan</h3>
+        <p>Set small, realistic goals each week and leave with skills you can keep using.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section-tint" id="eligibility">
+  <div class="wrap split">
     <div>
-      <h2 class="band-title">Join a free 6-week Chronic Disease Self-Management Program</h2>
-      <p class="band-hosted">Classes on Zoom and in person</p>
-      <a href="#classes" class="btn btn-yellow">See upcoming classes</a>
+      <p class="kicker">Who can join</p>
+      <h2>Is this program right for you?</h2>
+      <p class="section-sub">The program is open to anyone living with one or more chronic physical or mental health conditions, such as diabetes, hypertension, depression, arthritis or asthma.</p>
+      <p class="muted">Not sure if you qualify? Call <a href="tel:+12033616642">(203) 361-6642</a> and we'll help you figure it out.</p>
     </div>
-    <div class="badge" role="note">
-      <strong>Complete the program &amp; receive a $10 gift card!</strong>
-      <em>Available to the first 350 eligible participants</em>
+    <div class="elig-card">
+      <p class="elig-title">You're eligible if you live with a chronic condition <b>and</b> are:</p>
+      <div class="elig-option">
+        <span class="elig-icon">60+</span>
+        <div><strong>60 years of age or older</strong><span>Any chronic physical or mental health condition</span></div>
+      </div>
+      <div class="elig-or">or</div>
+      <div class="elig-option">
+        <span class="elig-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.5" r="2"/><path d="M12 8v6h5l2 5M12 11h5M9 10.5a6 6 0 1 0 7 8"/></svg>
+        </span>
+        <div><strong>Under 60 and living with a disability</strong><span>Any chronic physical or mental health condition</span></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="info" id="about">
-  <div class="info-left">
-    <h3 class="tab">Eligibility</h3>
-    <div class="info-body">
-      <p>Anyone <b>living with one or more chronic physical or mental health conditions</b>
-        (e.g., diabetes, hypertension, depression, arthritis, asthma) <b>AND</b> who is either:</p>
-      <ul>
-        <li><b>60 years of age or older</b>, or</li>
-        <li><b>Under 60 years of age and living with a disability.</b></li>
-      </ul>
-    </div>
-    <h3 class="tab">Program Benefits</h3>
-    <div class="info-body">
-      <ul class="benefits">
-        <li>Communicate more effectively with healthcare providers, friends, and family</li>
-        <li>Manage difficult emotions (fear, frustration, and depression)</li>
-        <li>Manage pain, fatigue, and stress</li>
-        <li>Increase physical activity safely</li>
-        <li>Learn healthier food choices</li>
-        <li>Help get access to resources</li>
-        <li>Make friends &amp; get support</li>
-        <li>Improve sleep</li>
-        <li>Prevent falls</li>
-      </ul>
-    </div>
-  </div>
-  <aside class="info-right">
-    <p class="open-title">2027 Registration<br><span>open to the public!</span></p>
-    <hr>
-    <p class="reserve">Questions? Reserve by phone or email:</p>
-    <p class="contact"><a href="tel:+12033616642">(203) 361-6642</a></p>
-    <p class="contact small"><a href="mailto:Portia.Howard@monitormyhealth.org">Portia.Howard@monitormyhealth.org</a></p>
-    <hr>
-    <p class="about-org">Monitor My Health is a Connecticut-based 501(c)(3) nonprofit organization dedicated to providing evidence-based health promotion services for families across Connecticut.</p>
-  </aside>
-</section>
-
-<section class="classes" id="classes">
+<section class="section" id="benefits">
   <div class="wrap">
-    <h2 class="section-title">Upcoming classes</h2>
-    <p class="section-sub">Each class meets once a week for 6 weeks. Choose the one that fits your schedule and pre-register to save your spot.</p>
+    <div class="section-head">
+      <p class="kicker">What you'll gain</p>
+      <h2>Skills for everyday life</h2>
+    </div>
+    <ul class="benefits">
+      <li><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>Talk more effectively with doctors, friends and family</span></li>
+      <li><svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21.2l8.8-8.8a5.5 5.5 0 0 0 0-7.8z"/></svg><span>Manage difficult emotions like fear, frustration and depression</span></li>
+      <li><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg><span>Handle pain, fatigue and stress</span></li>
+      <li><svg viewBox="0 0 24 24"><circle cx="13" cy="4" r="2"/><path d="m7 21 3-6 3 2v5M10 15l1-5 4 3 3 1M7 11l4-1"/></svg><span>Increase physical activity safely</span></li>
+      <li><svg viewBox="0 0 24 24"><path d="M12 3c-4 4-6 7.5-6 10a6 6 0 0 0 12 0c0-2.5-2-6-6-10z"/><path d="M12 21V11"/></svg><span>Make healthier food choices</span></li>
+      <li><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span>Find and access community resources</span></li>
+      <li><svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2M16 3.1a4 4 0 0 1 0 7.8M21 21v-2a4 4 0 0 0-3-3.9"/></svg><span>Make friends and get support</span></li>
+      <li><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg><span>Sleep better</span></li>
+      <li><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span>Prevent falls</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section-tint" id="classes">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Upcoming classes</p>
+      <h2>Find a class that fits your week</h2>
+      <p class="section-sub">Each class meets once a week for six weeks. Pre-register to save your spot, and we'll reach out to confirm.</p>
+    </div>
     <div class="class-grid" id="classGrid"><!-- filled from classes.js --></div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap faq-wrap">
+    <div class="section-head">
+      <p class="kicker">Questions</p>
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Does it cost anything?</summary>
+        <p>No. The program is completely free. Participants who complete the program can receive a $10 gift card, available to the first 350 eligible participants.</p>
+      </details>
+      <details>
+        <summary>How much time does it take?</summary>
+        <p>Classes meet once a week for six weeks. Each session is about two and a half hours.</p>
+      </details>
+      <details>
+        <summary>Who leads the classes?</summary>
+        <p>Sessions are led by trained facilitators using the Self-Management Resource Center's evidence-based curriculum.</p>
+      </details>
+      <details>
+        <summary>What do I need for a Zoom class?</summary>
+        <p>A computer, tablet or smartphone with an internet connection. If you're new to Zoom, give us a call at (203) 361-6642 and we'll talk through your options.</p>
+      </details>
+      <details>
+        <summary>What happens after I pre-register?</summary>
+        <p>Our team will contact you to confirm your spot and share the details you need for your first session.</p>
+      </details>
+    </div>
   </div>
 </section>
 
 <section class="register" id="register">
   <div class="wrap register-inner">
     <div class="register-intro">
-      <h2 class="section-title light">Pre-register</h2>
-      <p>Fill out this short form and we'll contact you to confirm your spot and send class details.</p>
-      <p>Prefer the phone? Call <a href="tel:+12033616642">(203) 361-6642</a>.</p>
+      <p class="kicker light">Pre-register</p>
+      <h2>Save your spot</h2>
+      <p>Fill out this short form and we'll contact you to confirm your place and send class details.</p>
+      <div class="contact-list">
+        <a href="tel:+12033616642"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(203) 361-6642</a>
+        <a href="mailto:Portia.Howard@monitormyhealth.org"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>Portia.Howard@monitormyhealth.org</a>
+      </div>
     </div>
 
     <form id="regForm" class="reg-form" novalidate>
       <div class="field full">
-        <label for="classId">Class *</label>
+        <label for="classId">Class <span class="req">*</span></label>
         <select id="classId" name="classId" required></select>
       </div>
-
       <div class="field">
-        <label for="fullName">Full name *</label>
+        <label for="fullName">Full name <span class="req">*</span></label>
         <input id="fullName" name="fullName" required autocomplete="name">
       </div>
       <div class="field">
-        <label for="email">Email *</label>
+        <label for="email">Email <span class="req">*</span></label>
         <input id="email" name="email" type="email" required autocomplete="email">
       </div>
       <div class="field">
-        <label for="phone">Phone *</label>
+        <label for="phone">Phone <span class="req">*</span></label>
         <input id="phone" name="phone" type="tel" required autocomplete="tel">
       </div>
       <div class="field">
         <label for="town">Town / city</label>
         <input id="town" name="town" autocomplete="address-level2">
       </div>
-
       <fieldset class="field full">
-        <legend>Which describes you? *</legend>
-        <label class="choice"><input type="radio" name="eligibility" value="60 or older" required> I am 60 or older</label>
-        <label class="choice"><input type="radio" name="eligibility" value="Under 60 with a disability"> I am under 60 and living with a disability</label>
-        <label class="choice"><input type="radio" name="eligibility" value="Not sure"> Not sure</label>
+        <legend>Which describes you? <span class="req">*</span></legend>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="eligibility" value="60 or older" required><span>I'm 60 or older</span></label>
+          <label class="choice"><input type="radio" name="eligibility" value="Under 60 with a disability"><span>I'm under 60 and living with a disability</span></label>
+          <label class="choice"><input type="radio" name="eligibility" value="Not sure"><span>Not sure</span></label>
+        </div>
       </fieldset>
-
       <div class="field">
         <label for="contactPref">Best way to reach you</label>
         <select id="contactPref" name="contactPref">
@@ -144,34 +252,47 @@
         <label for="heardFrom">How did you hear about us?</label>
         <input id="heardFrom" name="heardFrom">
       </div>
-
       <div class="field full">
         <label for="notes">Accommodations or anything we should know?</label>
         <textarea id="notes" name="notes"></textarea>
       </div>
-
-      <label class="choice full consent">
+      <label class="consent full">
         <input type="checkbox" name="consent" value="yes" required>
-        I agree to be contacted by Monitor My Health about this program. *
+        <span>I agree to be contacted by Monitor My Health about this program. <span class="req">*</span></span>
       </label>
-
-      <!-- spam trap -->
       <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
       <input type="hidden" name="className" id="className">
-
-      <div class="full">
-        <button type="submit" class="btn btn-red">Submit pre-registration</button>
+      <div class="full form-actions">
+        <button type="submit" class="btn btn-primary btn-lg">Submit pre-registration</button>
         <div class="reg-msg" id="regMsg" role="status" aria-live="polite"></div>
       </div>
     </form>
   </div>
 </section>
+<!-- WP:END -->
 
+<!-- SITE-FOOTER:START -->
 <footer class="footer">
-  <div class="wrap">
-    <p>© <span id="year"></span> Monitor My Health · <a href="tel:+12033616642">(203) 361-6642</a> · <a href="mailto:Portia.Howard@monitormyhealth.org">Portia.Howard@monitormyhealth.org</a></p>
+  <div class="wrap footer-inner">
+    <div>
+      <a href="#" class="brand brand-light">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="#7fb8e6" stroke-width="4"/><path d="M20 30s-9-5.6-9-11.6A4.9 4.9 0 0 1 20 16a4.9 4.9 0 0 1 9 2.4C29 24.4 20 30 20 30z" fill="#e5484d"/></svg>
+        <span class="brand-text">Monitor<span>MyHealth</span></span>
+      </a>
+      <p>Monitor My Health is a Connecticut-based 501(c)(3) nonprofit organization dedicated to providing evidence-based health promotion services for families across Connecticut.</p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p><a href="tel:+12033616642">(203) 361-6642</a><br><a href="mailto:Portia.Howard@monitormyhealth.org">Portia.Howard@monitormyhealth.org</a></p>
+    </div>
+    <div>
+      <h4>Program</h4>
+      <p><a href="#program">How it works</a><br><a href="#eligibility">Who can join</a><br><a href="#classes">Upcoming classes</a><br><a href="#faq">FAQ</a></p>
+    </div>
   </div>
+  <div class="wrap footer-base">© <span id="year"></span> Monitor My Health. All rights reserved.</div>
 </footer>
+<!-- SITE-FOOTER:END -->
 
 <script src="classes.js"></script>
 <script src="app.js"></script>
