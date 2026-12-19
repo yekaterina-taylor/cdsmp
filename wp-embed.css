@@ -55,6 +55,7 @@
 #cdsmp .hero-inner { display: grid; grid-template-columns: 1.2fr .8fr; gap: 64px; align-items: center; }
 #cdsmp .eyebrow { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 22px; padding: 7px 16px 7px 12px;
   background: #fff; border: 1px solid var(--line); border-radius: 999px; font-weight: 700; font-size: 14px; color: var(--navy); box-shadow: var(--shadow); }
+#cdsmp .eyebrow .eyebrow-sep { color: #8a9bb0; font-weight: 400; }
 #cdsmp .eyebrow .dot { width: 9px; height: 9px; border-radius: 50%; background: #22a55b; box-shadow: 0 0 0 4px rgba(34,165,91,.18); }
 #cdsmp .hero h1 { font-family: var(--serif); font-weight: 700; letter-spacing: -0.01em; line-height: 1.15; }
 #cdsmp .hero h1 > span { display: block; }
