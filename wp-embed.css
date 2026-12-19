@@ -270,7 +270,7 @@
 #cdsmp .cond-list { list-style: none; padding: 0; margin: 14px 0 22px; display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 8px 28px; color: #111; font-size: 17px; font-weight: 600; }
 #cdsmp .cond-list li { display: flex; align-items: center; gap: 9px; }
 #cdsmp .cond-list li::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--coral-btn); flex-shrink: 0; }
-#cdsmp .cond-list .cond-any { grid-column: 1 / -1; }
+#cdsmp .cond-list .cond-any { grid-column: 1 / -1; justify-self: center; }
 #cdsmp .hero .hero-title { margin: 0; }
 
 @container cdsmp (max-width: 760px) {
