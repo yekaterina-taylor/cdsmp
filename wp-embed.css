@@ -70,7 +70,7 @@
 #cdsmp .hero-visual { position: relative; min-height: 440px; }
 #cdsmp .hero-panel { position: absolute; inset: 0 0 40px 30px; border-radius: 28px; overflow: hidden;
   background: linear-gradient(145deg, var(--blue) 0%, var(--navy-2) 70%, var(--navy) 100%); box-shadow: var(--shadow-lg); }
-#cdsmp .hero-panel::after { content: ""; position: absolute; width: 360px; height: 360px; right: -120px; top: -120px; border-radius: 50%; background: rgba(255,255,255,.08); }
+#cdsmp .hero-panel img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; }
 #cdsmp .chips { position: absolute; top: 36px; left: 36px; right: 36px; display: flex; flex-wrap: wrap; gap: 10px; z-index: 1; }
 #cdsmp .chips span { padding: 8px 14px; border-radius: 999px; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.22);
   color: #fff; font-weight: 600; font-size: 14px; backdrop-filter: blur(4px); }
