@@ -16,7 +16,7 @@ const SITE_CONFIG = {
 const CLASSES = [
   {
     id: 'zoom-2027-01-mon',
-    name: 'Monday Afternoon Zoom Class',
+    name: 'Statewide Online Class (Zoom)',
     format: 'Zoom',
     location: '',
     startDate: 'Monday, January 11, 2027',
@@ -24,7 +24,7 @@ const CLASSES = [
     weeks: 6,
     language: 'English',
     status: 'open',
-    note: '',
+    note: 'Open to eligible residents anywhere in Connecticut. Join from home on a computer, tablet or phone.',
   },
   {
     id: 'stern-village-2027-01',
