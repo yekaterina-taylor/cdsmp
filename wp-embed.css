@@ -59,9 +59,9 @@
 #cdsmp .eyebrow .dot { width: 9px; height: 9px; border-radius: 50%; background: #22a55b; box-shadow: 0 0 0 4px rgba(34,165,91,.18); }
 #cdsmp .hero h1 { font-family: var(--serif); font-weight: 700; letter-spacing: -0.01em; line-height: 1.15; }
 #cdsmp .hero h1 > span { display: block; }
-#cdsmp .ht-q { color: var(--navy); font-size: clamp(28px, 2.9vw, 40px); }
-#cdsmp .ht-cond { color: var(--coral-dark); font-size: clamp(28px, 2.9vw, 40px); }
-#cdsmp .ht-q2 { margin-top: 18px; }
+#cdsmp .ht-q { color: var(--navy); font-size: clamp(40px, 4.6vw, 62px); line-height: 1.05; }
+#cdsmp .ht-cond { color: var(--coral-dark); font-size: clamp(20px, 1.8vw, 25px); font-weight: 600; line-height: 1.35; }
+#cdsmp .ht-q2 { margin-top: 14px; }
 #cdsmp .lead { font-size: clamp(18px, 1.6vw, 20px); color: var(--muted); margin: 22px 0 32px; max-width: 560px; }
 #cdsmp .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; }
 #cdsmp .hero-trust { list-style: none; padding: 0; margin: 32px 0 0; display: flex; flex-direction: column; gap: 10px; font-weight: 600; font-size: 15px; color: var(--navy); }
