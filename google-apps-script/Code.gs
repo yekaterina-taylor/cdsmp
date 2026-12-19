@@ -26,7 +26,7 @@ const COLUMNS = [
   ['notes',       'Accommodations / notes'],
 ];
 
-// Reject a second pre-registration for the same class with the same email.
+// Reject a second pre-registration for the same class with the same email or phone.
 const BLOCK_DUPLICATES = true;
 
 function setup() {
@@ -45,7 +45,10 @@ function doPost(e) {
     if (p.website) return json_({ ok: true }); // spam trap
 
     const email = String(p.email || '').trim().toLowerCase();
-    if (!String(p.fullName || '').trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !p.classId) {
+    const phoneDigits = String(p.phone || '').replace(/\D/g, '');
+    // Email is optional; name, phone and class are required.
+    if (!String(p.fullName || '').trim() || phoneDigits.length < 10 || !p.classId ||
+        (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))) {
       return json_({ ok: false, error: 'Please fill in the required fields.' });
     }
 
@@ -54,11 +57,16 @@ function doPost(e) {
     if (BLOCK_DUPLICATES && sheet.getLastRow() > 1) {
       const idCol = 1 + COLUMNS.findIndex(c => c[0] === 'classId') + 1;
       const emailCol = 1 + COLUMNS.findIndex(c => c[0] === 'email') + 1;
+      const phoneCol = 1 + COLUMNS.findIndex(c => c[0] === 'phone') + 1;
       const n = sheet.getLastRow() - 1;
       const ids = sheet.getRange(2, idCol, n, 1).getValues();
       const emails = sheet.getRange(2, emailCol, n, 1).getValues();
+      const phones = sheet.getRange(2, phoneCol, n, 1).getValues();
       for (let i = 0; i < n; i++) {
-        if (String(ids[i][0]) === String(p.classId) && String(emails[i][0]).toLowerCase() === email) {
+        const sameClass = String(ids[i][0]) === String(p.classId);
+        const sameEmail = email && String(emails[i][0]).toLowerCase() === email;
+        const samePhone = String(phones[i][0]).replace(/\D/g, '') === phoneDigits;
+        if (sameClass && (sameEmail || samePhone)) {
           return json_({ ok: false, error: "You're already pre-registered for this class." });
         }
       }
