@@ -104,7 +104,7 @@ h3 { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
 .hero h1 { font-family: var(--serif); font-weight: 700; letter-spacing: -0.01em; line-height: 1.15; }
 .hero h1 > span { display: block; }
 .ht-q { color: var(--navy); font-size: clamp(40px, 4.6vw, 62px); line-height: 1.05; }
-.ht-cond { color: var(--coral-dark); font-size: clamp(20px, 1.8vw, 25px); font-weight: 600; line-height: 1.35; }
+.ht-cond { color: #111; font-size: clamp(20px, 1.8vw, 25px); font-weight: 600; line-height: 1.35; }
 .ht-q2 { margin-top: 14px; }
 .lead { font-size: clamp(18px, 1.6vw, 20px); color: var(--muted); margin: 22px 0 32px; max-width: 560px; }
 .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; }
