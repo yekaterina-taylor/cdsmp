@@ -98,7 +98,7 @@
     const err = document.getElementById('err-' + key);
     if (err) err.remove();
     const el = form.elements[key];
-    const box = key === 'eligibility' ? form.querySelector('fieldset') : key === 'consent' ? document.getElementById('consentLabel') : null;
+    const box = key === 'eligibility' ? form.querySelector('fieldset') : (key === 'consent' || key === 'ctResident') ? document.getElementById(key + 'Label') : null;
     if (box) box.classList.remove('has-error');
     const target = box && key === 'eligibility' ? box : (el && el.length && !el.tagName ? null : el);
     if (target && target.removeAttribute) {
@@ -115,10 +115,10 @@
       const fs = form.querySelector('fieldset');
       fs.classList.add('has-error'); fs.appendChild(p);
       fs.setAttribute('aria-invalid', 'true'); fs.setAttribute('aria-describedby', p.id);
-    } else if (key === 'consent') {
-      const lab = document.getElementById('consentLabel');
+    } else if (key === 'consent' || key === 'ctResident') {
+      const lab = document.getElementById(key + 'Label');
       lab.classList.add('has-error'); lab.insertAdjacentElement('afterend', p);
-      const cb = form.elements.consent;
+      const cb = form.elements[key];
       cb.setAttribute('aria-invalid', 'true'); cb.setAttribute('aria-describedby', p.id);
     } else {
       const el = form.elements[key];
@@ -131,7 +131,7 @@
     const el = key === 'eligibility' ? form.querySelector('input[name=eligibility]') : form.elements[key];
     if (el && el.focus) { el.focus(); if (el.scrollIntoView) el.scrollIntoView({ block: 'center' }); }
   }
-  ['classId', 'fullName', 'email', 'phone', 'consent'].forEach(k => {
+  ['classId', 'fullName', 'email', 'phone', 'ctResident', 'consent'].forEach(k => {
     const el = form.elements[k];
     if (el) el.addEventListener(el.type === 'checkbox' || el.tagName === 'SELECT' ? 'change' : 'input', () => clearError(k));
   });
@@ -149,8 +149,9 @@
     else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) problems.push(['email', 'This email address doesn\u2019t look complete. Please check it.']);
     if (f.phone.value.replace(/\D/g, '').length < 10) problems.push(['phone', 'Please enter a 10-digit phone number, for example 203-555-0123.']);
     if (!form.querySelector('input[name=eligibility]:checked')) problems.push(['eligibility', 'Please choose at least one option that describes you.']);
+    if (!f.ctResident.checked) problems.push(['ctResident', 'This program is for Connecticut residents. Please tick this box to confirm.']);
     if (!f.consent.checked) problems.push(['consent', 'Please tick this box so we can contact you.']);
-    ['classId', 'fullName', 'phone', 'email', 'eligibility', 'consent'].forEach(clearError);
+    ['classId', 'fullName', 'phone', 'email', 'eligibility', 'ctResident', 'consent'].forEach(clearError);
     if (problems.length) {
       problems.forEach(([k, t]) => setError(k, t));
       show(problems.length === 1 ? 'Please fix 1 thing above.' : 'Please fix ' + problems.length + ' things above.', false);

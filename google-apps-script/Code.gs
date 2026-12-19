@@ -19,11 +19,9 @@ const COLUMNS = [
   ['fullName',    'Full name'],
   ['email',       'Email'],
   ['phone',       'Phone'],
-  ['town',        'Town / city'],
   ['eligibility', 'Eligibility'],
+  ['ctResident',  'Lives in Connecticut'],
   ['contactPref', 'Contact preference'],
-  ['heardFrom',   'Heard about us from'],
-  ['notes',       'Accommodations / notes'],
 ];
 
 // Reject a second pre-registration for the same class with the same email or phone.
@@ -49,7 +47,7 @@ function doPost(e) {
     const email = String(p.email || '').trim().toLowerCase();
     const phoneDigits = String(p.phone || '').replace(/\D/g, '');
     // Name, email, phone and class are required.
-    if (!String(p.fullName || '').trim() || phoneDigits.length < 10 || !p.classId ||
+    if (!String(p.fullName || '').trim() || phoneDigits.length < 10 || !p.classId || p.ctResident !== 'yes' ||
         !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       return json_({ ok: false, error: 'Please fill in the required fields.' });
     }
