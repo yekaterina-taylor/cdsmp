@@ -4,7 +4,6 @@
   const form = document.getElementById('regForm');
   const msg = document.getElementById('regMsg');
   const classNameInput = document.getElementById('className');
-  const nextCard = document.getElementById('nextClass');
   const yearEl = document.getElementById('year');
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
@@ -75,15 +74,6 @@
   }
 
   const open = CLASSES.filter(c => statusOf(c) === 'open');
-
-  // ---- "Next class" card in the hero ----
-  if (nextCard && open.length) {
-    const c = open[0];
-    nextCard.innerHTML = `
-      <p class="next-label">Next class</p>
-      <p class="next-name">${esc(c.startDate)}</p>
-      <p class="next-meta">${esc(c.time)} · ${isZoom(c) ? 'On Zoom' : esc(c.location || 'In person')}</p>`;
-  }
 
   if (!form) return;
 
