@@ -241,6 +241,8 @@
 #cdsmp, #cdsmp *, #cdsmp *::before, #cdsmp *::after { transition: none !important; }
 #cdsmp .btn-primary:hover, #cdsmp .class-card.is-open:hover { transform: none; }
 }
+#cdsmp .footnote-link { color: inherit; text-decoration: none; font-weight: 800; margin-left: 1px; }
+#cdsmp .footnote-link:hover { text-decoration: underline; }
 
 
 /* WordPress theme guards */
