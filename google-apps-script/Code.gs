@@ -46,9 +46,9 @@ function doPost(e) {
 
     const email = String(p.email || '').trim().toLowerCase();
     const phoneDigits = String(p.phone || '').replace(/\D/g, '');
-    // Email is optional; name, phone and class are required.
+    // Name, email, phone and class are required.
     if (!String(p.fullName || '').trim() || phoneDigits.length < 10 || !p.classId ||
-        (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))) {
+        !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       return json_({ ok: false, error: 'Please fill in the required fields.' });
     }
 
