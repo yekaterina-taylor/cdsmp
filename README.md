@@ -24,7 +24,6 @@ The website (and the WordPress page) update within a couple of minutes.
 | `note`      | Optional short note shown on the card                     |
 
 To add a class, copy one `{ ... }` block and give it a new `id`.
-The first open class is also shown as **Next class** at the top of the page.
 
 ## Connecting the Google Sheet (one time)
 
