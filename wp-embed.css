@@ -184,6 +184,8 @@
 @container cdsmp (max-width: 680px) {
 #cdsmp .wrap { padding: 0 20px; }
 #cdsmp .topbar-phone { display: none; }
+#cdsmp .topbar-inner { height: 72px; }
+#cdsmp .brand img { height: 40px; }
 #cdsmp .hero { padding: 48px 0 64px; }
 #cdsmp .hero-visual { min-height: 400px; }
 #cdsmp .hero-panel { left: 0; }
