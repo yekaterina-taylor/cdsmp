@@ -312,3 +312,8 @@ h3 { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
 .hero-side .hero-ctas { margin-top: 40px; justify-content: center; }
 .hero-copy .lead { margin-bottom: 0; }
 @media (max-width: 760px) { .hero-side .hero-ctas { margin-top: 32px; justify-content: flex-start; } }
+.incentive-note { display: flex; align-items: center; gap: 14px; margin: 22px 0 0; padding: 16px 20px; border-radius: 14px; background: #fdf1d8; color: var(--navy); font-weight: 600; font-size: 17px; max-width: 760px; }
+.incentive-note svg { width: 28px; height: 28px; flex-shrink: 0; fill: none; stroke: var(--coral-text); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.hero-side .hero-ctas { flex-direction: column; align-items: stretch; max-width: 420px; margin-left: auto; margin-right: auto; }
+.hero-side .hero-ctas .btn { justify-content: center; }
+@media (max-width: 760px) { .hero-side .hero-ctas { margin-left: 0; } }
