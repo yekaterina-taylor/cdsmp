@@ -266,21 +266,28 @@
 @container cdsmp (max-width: 760px) {
 #cdsmp .hero-side .hero-ctas { margin-left: 0; }
 }
-#cdsmp .hero-copy .ht-cond { font-family: var(--serif); font-weight: 700; margin: 0; }
-#cdsmp .cond-list { list-style: none; padding: 0; margin: 14px 0 22px; display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 8px 28px; color: var(--navy); font-size: 18px; font-weight: 600; }
-#cdsmp .cond-list li { display: flex; align-items: center; gap: 9px; }
-#cdsmp .cond-list li::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--coral-btn); flex-shrink: 0; }
-#cdsmp .cond-list .cond-any { grid-column: 1 / -1; justify-self: center; }
 #cdsmp .hero .hero-title { margin: 0; }
-
-@container cdsmp (max-width: 760px) {
-#cdsmp .cond-list { grid-template-columns: repeat(2, auto); gap: 8px 22px; }
-}
 #cdsmp .hero-copy .hero-trust { margin-top: 18px; }
 #cdsmp .hero-kicker { margin: 0 0 10px; font-size: 15px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #1c7a43; }
 #cdsmp .hero-q { margin: 14px 0 0; font-size: 22px; font-weight: 700; line-height: 1.35; color: var(--navy); }
 #cdsmp .hero-conds { margin: 4px 0 0; font-size: 18px; line-height: 1.55; color: var(--navy); max-width: 560px; }
 #cdsmp .hero-copy .lead { margin-top: 12px; color: var(--navy); }
+#cdsmp .hero-kicker { display: flex; align-items: center; gap: 12px; }
+#cdsmp .hero-kicker::before { content: ""; width: 32px; height: 3px; border-radius: 3px; background: #22a55b; flex-shrink: 0; }
+#cdsmp .hero .ht-q { letter-spacing: -0.02em; }
+#cdsmp .hero-q { margin-top: 22px; font-size: 21px; }
+#cdsmp .cond-chips { list-style: none; padding: 0; margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 8px; max-width: 600px; }
+#cdsmp .cond-chips li { padding: 7px 14px; border-radius: 999px; background: #eaf2fb; color: var(--navy); font-size: 16px; font-weight: 600; line-height: 1.3; }
+#cdsmp .cond-any { margin: 10px 0 0; font-size: 16px; font-weight: 600; color: var(--navy); }
+#cdsmp .hero-copy .lead { margin-top: 22px; font-size: 19px; line-height: 1.6; max-width: 580px; }
+#cdsmp .hero-copy .hero-trust-card { margin-top: 28px; padding: 18px 22px; gap: 12px; max-width: 580px; background: #fff; border: 1px solid var(--line); border-radius: 16px; font-size: 17px; }
+#cdsmp .hero-trust-card li { align-items: flex-start; gap: 12px; line-height: 1.4; }
+#cdsmp .hero-trust-card svg { flex-shrink: 0; width: 22px; height: 22px; }
+
+@container cdsmp (max-width: 760px) {
+#cdsmp .hero-q { font-size: 19px; }
+#cdsmp .cond-chips li { font-size: 15px; padding: 6px 12px; }
+}
 
 
 /* WordPress theme guards */
