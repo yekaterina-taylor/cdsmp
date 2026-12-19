@@ -35,8 +35,10 @@ result = []
 pos = 0
 for m in re.finditer(r'@media([^{]+)\{((?:[^{}]*\{[^{}]*\})*)\s*\}', css):
     result.append(scope(css[pos:m.start()]))
-    # @media → @container so the layout adapts to the WordPress content width
-    result.append(f'@container cdsmp{m.group(1)}{{\n{scope(m.group(2))}}}\n')
+    # width @media → @container so the layout adapts to the WordPress content width;
+    # other media queries (e.g. prefers-reduced-motion) stay as @media
+    kind = '@container cdsmp' if 'width' in m.group(1) else '@media'
+    result.append(f'{kind}{m.group(1)}{{\n{scope(m.group(2))}}}\n')
     pos = m.end()
 result.append(scope(css[pos:]))
 

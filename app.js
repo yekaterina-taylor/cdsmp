@@ -8,6 +8,16 @@
   const yearEl = document.getElementById('year');
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
+  // ---- Menu button (phones and tablets) ----
+  const toggle = document.querySelector('.nav-toggle');
+  const topbar = document.querySelector('.topbar');
+  if (toggle && topbar) {
+    const setOpen = open => { topbar.classList.toggle('nav-open', open); toggle.setAttribute('aria-expanded', String(open)); };
+    toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
+    topbar.querySelectorAll('.nav a').forEach(l => l.addEventListener('click', () => setOpen(false)));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') { setOpen(false); toggle.focus(); } });
+  }
+
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c =>
     ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -87,18 +97,69 @@
     msg.className = 'reg-msg ' + (ok ? 'ok' : 'err');
   }
 
+  // ---- Field-level errors ----
+  function clearError(key) {
+    const err = document.getElementById('err-' + key);
+    if (err) err.remove();
+    const el = form.elements[key];
+    const box = key === 'eligibility' ? form.querySelector('fieldset') : key === 'consent' ? document.getElementById('consentLabel') : null;
+    if (box) box.classList.remove('has-error');
+    const target = box && key === 'eligibility' ? box : (el && el.length && !el.tagName ? null : el);
+    if (target && target.removeAttribute) {
+      target.removeAttribute('aria-invalid');
+      const d = (target.getAttribute('aria-describedby') || '').split(' ').filter(x => x && x !== 'err-' + key).join(' ');
+      d ? target.setAttribute('aria-describedby', d) : target.removeAttribute('aria-describedby');
+    }
+  }
+  function setError(key, text) {
+    clearError(key);
+    const p = document.createElement('p');
+    p.className = 'field-error'; p.id = 'err-' + key; p.textContent = text;
+    if (key === 'eligibility') {
+      const fs = form.querySelector('fieldset');
+      fs.classList.add('has-error'); fs.appendChild(p);
+      fs.setAttribute('aria-invalid', 'true'); fs.setAttribute('aria-describedby', p.id);
+    } else if (key === 'consent') {
+      const lab = document.getElementById('consentLabel');
+      lab.classList.add('has-error'); lab.insertAdjacentElement('afterend', p);
+      const cb = form.elements.consent;
+      cb.setAttribute('aria-invalid', 'true'); cb.setAttribute('aria-describedby', p.id);
+    } else {
+      const el = form.elements[key];
+      el.setAttribute('aria-invalid', 'true');
+      el.setAttribute('aria-describedby', p.id);
+      el.parentNode.appendChild(p);
+    }
+  }
+  function focusField(key) {
+    const el = key === 'eligibility' ? form.querySelector('input[name=eligibility]') : form.elements[key];
+    if (el && el.focus) { el.focus(); if (el.scrollIntoView) el.scrollIntoView({ block: 'center' }); }
+  }
+  ['classId', 'fullName', 'email', 'phone', 'consent'].forEach(k => {
+    const el = form.elements[k];
+    if (el) el.addEventListener(el.type === 'checkbox' || el.tagName === 'SELECT' ? 'change' : 'input', () => clearError(k));
+  });
+  form.querySelectorAll('input[name=eligibility]').forEach(r => r.addEventListener('change', () => clearError('eligibility')));
+
   // ---- Submit ----
   form.addEventListener('submit', async e => {
     e.preventDefault();
     const f = form.elements;
-    const missing = [];
-    if (!f.classId.value) missing.push('a class');
-    if (!f.fullName.value.trim()) missing.push('your name');
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.value.trim())) missing.push('a valid email');
-    if (f.phone.value.replace(/\D/g, '').length < 10) missing.push('a phone number');
-    if (!form.querySelector('input[name=eligibility]:checked')) missing.push('which describes you');
-    if (!f.consent.checked) missing.push('your agreement to be contacted');
-    if (missing.length) { show('Please add ' + missing.join(', ') + '.', false); return; }
+    const problems = [];
+    const email = f.email.value.trim();
+    if (!f.classId.value) problems.push(['classId', 'Please choose a class.']);
+    if (!f.fullName.value.trim()) problems.push(['fullName', 'Please enter your name.']);
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) problems.push(['email', 'This email address doesn\u2019t look complete. Check it, or leave it blank.']);
+    if (f.phone.value.replace(/\D/g, '').length < 10) problems.push(['phone', 'Please enter a 10-digit phone number, for example 203-555-0123.']);
+    if (!form.querySelector('input[name=eligibility]:checked')) problems.push(['eligibility', 'Please choose the option that describes you.']);
+    if (!f.consent.checked) problems.push(['consent', 'Please tick this box so we can contact you.']);
+    ['classId', 'fullName', 'phone', 'email', 'eligibility', 'consent'].forEach(clearError);
+    if (problems.length) {
+      problems.forEach(([k, t]) => setError(k, t));
+      show(problems.length === 1 ? 'Please fix 1 thing above.' : 'Please fix ' + problems.length + ' things above.', false);
+      focusField(problems[0][0]);
+      return;
+    }
 
     const chosen = CLASSES.find(c => c.id === f.classId.value);
     classNameInput.value = chosen ? `${chosen.name} (${chosen.startDate}, ${chosen.time})` : 'Any class';

@@ -10,24 +10,27 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <!-- SITE-HEADER:START -->
 <header class="topbar">
   <div class="wrap topbar-inner">
-    <a href="#" class="brand">
+    <a href="https://monitormyhealth.org/" class="brand">
       <img src="logo.png" alt="Monitor My Health home" width="128" height="46">
     </a>
-    <nav class="nav" aria-label="Main">
+    <nav class="nav" id="siteNav" aria-label="Main">
       <a href="https://monitormyhealth.org/">Home</a>
       <a href="#program">Program</a>
       <a href="#eligibility">Who can join</a>
       <a href="#classes">Classes</a>
       <a href="#faq">FAQ</a>
+      <a href="tel:+12033616642" class="nav-phone">Call (203) 361-6642</a>
     </nav>
     <div class="topbar-actions">
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="siteNav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
       <a href="tel:+12033616642" class="topbar-phone">(203) 361-6642</a>
       <a href="#register" class="btn btn-primary btn-sm">Pre-register</a>
     </div>
@@ -35,12 +38,17 @@
 </header>
 <!-- SITE-HEADER:END -->
 
+<main id="main" tabindex="-1">
 <!-- WP:START -->
 <section class="hero">
   <div class="wrap hero-inner">
     <div class="hero-copy">
       <p class="eyebrow"><span class="dot"></span>2027 registration is open</p>
-      <h1>Are you living with diabetes, high blood pressure, depression, arthritis, obesity or asthma? <em>Do you want to improve your health?</em></h1>
+      <h1 class="hero-title">
+        <span class="ht-q">Are you living with</span>
+        <span class="ht-cond"><span>diabetes, high blood pressure,</span> <span>depression, arthritis, obesity, or asthma?</span></span>
+        <span class="ht-q ht-q2">Do you want to improve your health?</span>
+      </h1>
       <p class="lead">Join a free 6-week workshop for adults living with these and other ongoing health conditions.</p>
       <div class="hero-ctas">
         <a href="#classes" class="btn btn-primary">See upcoming classes</a>
@@ -213,6 +221,7 @@
     </div>
 
     <form id="regForm" class="reg-form" novalidate>
+      <p class="full form-note">Fields marked <span class="req">*</span> are required.</p>
       <div class="field full">
         <label for="classId">Class <span class="req">*</span></label>
         <select id="classId" name="classId" required></select>
@@ -222,15 +231,15 @@
         <input id="fullName" name="fullName" required autocomplete="name">
       </div>
       <div class="field">
-        <label for="email">Email <span class="req">*</span></label>
-        <input id="email" name="email" type="email" required autocomplete="email">
+        <label for="email">Email <span class="optional">(optional)</span></label>
+        <input id="email" name="email" type="email" autocomplete="email">
       </div>
       <div class="field">
         <label for="phone">Phone <span class="req">*</span></label>
         <input id="phone" name="phone" type="tel" required autocomplete="tel">
       </div>
       <div class="field">
-        <label for="town">Town / city</label>
+        <label for="town">Town / city <span class="optional">(optional)</span></label>
         <input id="town" name="town" autocomplete="address-level2">
       </div>
       <fieldset class="field full">
@@ -248,14 +257,14 @@
         </select>
       </div>
       <div class="field">
-        <label for="heardFrom">How did you hear about us?</label>
+        <label for="heardFrom">How did you hear about us? <span class="optional">(optional)</span></label>
         <input id="heardFrom" name="heardFrom">
       </div>
       <div class="field full">
-        <label for="notes">Accommodations or anything we should know?</label>
+        <label for="notes">Accommodations or anything we should know? <span class="optional">(optional)</span></label>
         <textarea id="notes" name="notes"></textarea>
       </div>
-      <label class="consent full">
+      <label class="consent full" id="consentLabel">
         <input type="checkbox" name="consent" value="yes" required>
         <span>I agree to be contacted by Monitor My Health about this program. <span class="req">*</span></span>
       </label>
@@ -269,22 +278,23 @@
   </div>
 </section>
 <!-- WP:END -->
+</main>
 
 <!-- SITE-FOOTER:START -->
 <footer class="footer">
   <div class="wrap footer-inner">
     <div>
-      <a href="#" class="brand brand-light">
+      <a href="https://monitormyhealth.org/" class="brand brand-light">
         <img src="logo.png" alt="Monitor My Health" width="134" height="48">
       </a>
       <p>Monitor My Health is a Connecticut-based 501(c)(3) nonprofit organization dedicated to providing evidence-based health promotion services for families across Connecticut.</p>
     </div>
     <div>
-      <h4>Contact</h4>
+      <h2>Contact</h2>
       <p><a href="tel:+12033616642">(203) 361-6642</a><br><a href="mailto:Portia.Howard@monitormyhealth.org">Portia.Howard@monitormyhealth.org</a></p>
     </div>
     <div>
-      <h4>Program</h4>
+      <h2>Program</h2>
       <p><a href="#program">How it works</a><br><a href="#eligibility">Who can join</a><br><a href="#classes">Upcoming classes</a><br><a href="#faq">FAQ</a></p>
     </div>
   </div>
@@ -293,6 +303,6 @@
 <!-- SITE-FOOTER:END -->
 
 <script src="classes.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>
