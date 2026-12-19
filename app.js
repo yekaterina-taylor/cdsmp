@@ -75,6 +75,12 @@
 
   const open = CLASSES.filter(c => statusOf(c) === 'open');
 
+  // "Notify me" under the classes preselects "Any class / future classes"
+  document.querySelectorAll('[data-notify]').forEach(b => b.addEventListener('click', () => {
+    if (select) select.value = 'any';
+    setTimeout(() => { const n = document.getElementById('fullName'); if (n) n.focus({ preventScroll: true }); }, 600);
+  }));
+
   if (!form) return;
 
   // ---- Class dropdown (open classes only) ----
