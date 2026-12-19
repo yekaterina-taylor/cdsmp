@@ -142,7 +142,7 @@
     if (!email) problems.push(['email', 'Please enter your email address.']);
     else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) problems.push(['email', 'This email address doesn\u2019t look complete. Please check it.']);
     if (f.phone.value.replace(/\D/g, '').length < 10) problems.push(['phone', 'Please enter a 10-digit phone number, for example 203-555-0123.']);
-    if (!form.querySelector('input[name=eligibility]:checked')) problems.push(['eligibility', 'Please choose the option that describes you.']);
+    if (!form.querySelector('input[name=eligibility]:checked')) problems.push(['eligibility', 'Please choose at least one option that describes you.']);
     if (!f.consent.checked) problems.push(['consent', 'Please tick this box so we can contact you.']);
     ['classId', 'fullName', 'phone', 'email', 'eligibility', 'consent'].forEach(clearError);
     if (problems.length) {

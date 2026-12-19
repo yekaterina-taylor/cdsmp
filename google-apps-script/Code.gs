@@ -41,7 +41,9 @@ function doPost(e) {
   const lock = LockService.getScriptLock();
   try {
     lock.waitLock(10000);
-    const p = (e && e.parameter) || {};
+    const p = Object.assign({}, (e && e.parameter) || {});
+    // Checkbox groups send several values; keep them all.
+    if (e && e.parameters && e.parameters.eligibility) p.eligibility = e.parameters.eligibility.join('; ');
     if (p.website) return json_({ ok: true }); // spam trap
 
     const email = String(p.email || '').trim().toLowerCase();
