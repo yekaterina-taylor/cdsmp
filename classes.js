@@ -48,6 +48,6 @@ const CLASSES = [
     weeks: 6,
     language: 'English',
     status: 'open',
-    note: '',
+    note: 'Open to the public.',
   },
 ];
