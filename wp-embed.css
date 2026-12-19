@@ -277,6 +277,10 @@
 #cdsmp .cond-list { grid-template-columns: repeat(2, auto); gap: 8px 22px; }
 }
 #cdsmp .hero-copy .hero-trust { margin-top: 24px; }
+#cdsmp .hero-kicker { margin: 0 0 14px; font-size: 15px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #1c7a43; }
+#cdsmp .hero-q { margin: 22px 0 0; font-size: 22px; font-weight: 700; line-height: 1.35; color: var(--navy); }
+#cdsmp .hero-conds { margin: 8px 0 0; font-size: 18px; line-height: 1.55; color: var(--navy); max-width: 560px; }
+#cdsmp .hero-copy .lead { margin-top: 18px; }
 
 
 /* WordPress theme guards */

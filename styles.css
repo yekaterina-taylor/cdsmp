@@ -325,3 +325,8 @@ h3 { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
 .hero .hero-title { margin: 0; }
 @media (max-width: 760px) { .cond-list { grid-template-columns: repeat(2, auto); gap: 8px 22px; } }
 .hero-copy .hero-trust { margin-top: 24px; }
+/* Hero text, simplified: one serif headline, everything else sans; navy + green */
+.hero-kicker { margin: 0 0 14px; font-size: 15px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #1c7a43; }
+.hero-q { margin: 22px 0 0; font-size: 22px; font-weight: 700; line-height: 1.35; color: var(--navy); }
+.hero-conds { margin: 8px 0 0; font-size: 18px; line-height: 1.55; color: var(--navy); max-width: 560px; }
+.hero-copy .lead { margin-top: 18px; }
