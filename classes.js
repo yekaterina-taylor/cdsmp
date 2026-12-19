@@ -24,7 +24,7 @@ const CLASSES = [
     weeks: 6,
     language: 'English',
     status: 'open',
-    note: 'Open to eligible residents anywhere in Connecticut. Join from home on a computer, tablet or phone.',
+    note: 'Open to the public.',
   },
   {
     id: 'stern-village-2027-01',
