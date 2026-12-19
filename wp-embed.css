@@ -59,7 +59,7 @@
 #cdsmp .eyebrow .dot { width: 9px; height: 9px; border-radius: 50%; background: #22a55b; box-shadow: 0 0 0 4px rgba(34,165,91,.18); }
 #cdsmp .hero h1 { font-family: var(--serif); font-weight: 700; letter-spacing: -0.01em; line-height: 1.15; }
 #cdsmp .hero h1 > span { display: block; }
-#cdsmp .ht-q { color: var(--navy); font-size: clamp(40px, 4.4vw, 58px); line-height: 1.05; }
+#cdsmp .ht-q { color: var(--navy); font-size: clamp(32px, 3.5vw, 46px); line-height: 1.08; }
 #cdsmp .ht-cond { color: var(--navy); font-size: clamp(20px, 1.7vw, 24px); font-weight: 700; line-height: 1.35; }
 #cdsmp .ht-q2 { margin-top: 14px; }
 #cdsmp .lead { font-size: 18px; color: var(--muted); margin: 20px 0 32px; max-width: 560px; }
@@ -276,11 +276,11 @@
 @container cdsmp (max-width: 760px) {
 #cdsmp .cond-list { grid-template-columns: repeat(2, auto); gap: 8px 22px; }
 }
-#cdsmp .hero-copy .hero-trust { margin-top: 24px; }
-#cdsmp .hero-kicker { margin: 0 0 14px; font-size: 15px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #1c7a43; }
-#cdsmp .hero-q { margin: 22px 0 0; font-size: 22px; font-weight: 700; line-height: 1.35; color: var(--navy); }
-#cdsmp .hero-conds { margin: 8px 0 0; font-size: 18px; line-height: 1.55; color: var(--navy); max-width: 560px; }
-#cdsmp .hero-copy .lead { margin-top: 18px; }
+#cdsmp .hero-copy .hero-trust { margin-top: 18px; }
+#cdsmp .hero-kicker { margin: 0 0 10px; font-size: 15px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #1c7a43; }
+#cdsmp .hero-q { margin: 14px 0 0; font-size: 22px; font-weight: 700; line-height: 1.35; color: var(--navy); }
+#cdsmp .hero-conds { margin: 4px 0 0; font-size: 18px; line-height: 1.55; color: var(--navy); max-width: 560px; }
+#cdsmp .hero-copy .lead { margin-top: 12px; color: var(--navy); }
 
 
 /* WordPress theme guards */
