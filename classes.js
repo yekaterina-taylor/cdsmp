@@ -27,6 +27,18 @@ const CLASSES = [
     note: '',
   },
   {
+    id: 'stern-village-2027-01',
+    name: 'Stern Village (residents only)',
+    format: 'In person',
+    location: '200 Hedgehog Circle, Trumbull, CT 06611',
+    startDate: 'Tuesday, January 12, 2027',
+    time: '9:30 am – 12:00 pm',
+    weeks: 6,
+    language: 'English',
+    status: 'open',
+    note: 'This class is open to Stern Village residents only.',
+  },
+  {
     id: 'plainfield-2027-01',
     name: 'Plainfield Senior Center',
     format: 'In person',                  // "Zoom" or "In person"
