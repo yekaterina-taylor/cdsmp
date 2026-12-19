@@ -301,3 +301,9 @@ h3 { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
 
 .footnote-link { color: inherit; text-decoration: none; font-weight: 800; margin-left: 1px; }
 .footnote-link:hover { text-decoration: underline; }
+
+.notify-cta { margin-top: 32px; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 26px 30px; border-radius: 18px; background: var(--tint); border: 1px solid var(--line); }
+.notify-cta h3 { margin: 0 0 6px; font-family: var(--serif); font-size: 24px; color: var(--navy); }
+.notify-cta p { margin: 0; color: var(--muted); font-size: 17px; max-width: 640px; }
+.notify-cta .btn { flex-shrink: 0; }
+@media (max-width: 760px) { .notify-cta { flex-direction: column; align-items: flex-start; padding: 22px; } }
