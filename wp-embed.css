@@ -64,7 +64,7 @@
 #cdsmp .ht-q2 { margin-top: 18px; }
 #cdsmp .lead { font-size: clamp(18px, 1.6vw, 20px); color: var(--muted); margin: 22px 0 32px; max-width: 560px; }
 #cdsmp .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; }
-#cdsmp .hero-trust { list-style: none; padding: 0; margin: 32px 0 0; display: flex; flex-wrap: wrap; gap: 10px 26px; font-weight: 600; font-size: 15px; color: var(--navy); }
+#cdsmp .hero-trust { list-style: none; padding: 0; margin: 32px 0 0; display: flex; flex-direction: column; gap: 10px; font-weight: 600; font-size: 15px; color: var(--navy); }
 #cdsmp .hero-trust li { display: flex; align-items: center; gap: 8px; }
 #cdsmp .hero-trust svg { width: 20px; height: 20px; padding: 3px; border-radius: 50%; background: #dff3e7; fill: none; stroke: #1c8a4b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 #cdsmp .hero-visual { position: relative; min-height: 440px; }
