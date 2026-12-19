@@ -96,7 +96,7 @@ h3 { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
 /* ---------- Hero ---------- */
 .hero { position: relative; overflow: hidden; padding: 80px 0 96px;
   background: radial-gradient(1200px 500px at 85% -10%, var(--blue-soft), transparent 60%), linear-gradient(#fff, #fbfcfe); }
-.hero-inner { display: grid; grid-template-columns: 1.2fr .8fr; gap: 64px; align-items: center; }
+.hero-inner { display: grid; grid-template-columns: 1.2fr .8fr; gap: 64px; align-items: start; }
 .eyebrow { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 22px; padding: 7px 16px 7px 12px;
   background: #fff; border: 1px solid var(--line); border-radius: 999px; font-weight: 700; font-size: 14px; color: var(--navy); box-shadow: var(--shadow); }
 .eyebrow .eyebrow-sep { color: #8a9bb0; font-weight: 400; }
