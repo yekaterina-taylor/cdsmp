@@ -59,10 +59,9 @@
 #cdsmp .eyebrow .dot { width: 9px; height: 9px; border-radius: 50%; background: #22a55b; box-shadow: 0 0 0 4px rgba(34,165,91,.18); }
 #cdsmp .hero h1 { font-family: var(--serif); font-weight: 700; letter-spacing: -0.01em; line-height: 1.15; }
 #cdsmp .hero h1 > span { display: block; }
-#cdsmp .ht-q { color: var(--navy); font-size: clamp(28px, 3vw, 42px); }
-#cdsmp .ht-cond { color: var(--coral-dark); font-size: clamp(19px, 1.5vw, 22px); margin: 10px 0 0 clamp(0px, 2.6vw, 40px); line-height: 1.5; word-spacing: .12em; }
-#cdsmp .ht-cond > span { display: block; }
-#cdsmp .ht-q2 { margin-top: 28px; }
+#cdsmp .ht-q { color: var(--navy); font-size: clamp(28px, 2.9vw, 40px); }
+#cdsmp .ht-cond { color: var(--coral-dark); font-size: clamp(28px, 2.9vw, 40px); margin: 18px 0 0; }
+#cdsmp .ht-q2 { margin-top: 18px; }
 #cdsmp .lead { font-size: clamp(18px, 1.6vw, 20px); color: var(--muted); margin: 22px 0 32px; max-width: 560px; }
 #cdsmp .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; }
 #cdsmp .hero-trust { list-style: none; padding: 0; margin: 32px 0 0; display: flex; flex-wrap: wrap; gap: 10px 26px; font-weight: 600; font-size: 15px; color: var(--navy); }
@@ -208,8 +207,8 @@
 
 @container cdsmp (max-width: 680px) {
 #cdsmp .wrap { padding: 0 20px; }
-#cdsmp .ht-cond > span { display: inline; }
-#cdsmp .ht-cond { margin-left: 0; }
+#cdsmp .eyebrow { display: block; border-radius: 16px; line-height: 1.5; padding: 8px 14px; }
+#cdsmp .eyebrow .dot { display: inline-block; margin-right: 6px; vertical-align: 1px; }
 #cdsmp .topbar-phone { display: none; }
 #cdsmp .topbar-actions { gap: 10px; }
 #cdsmp .topbar-actions .btn-sm { padding: 10px 14px; }

@@ -103,10 +103,9 @@ h3 { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
 .eyebrow .dot { width: 9px; height: 9px; border-radius: 50%; background: #22a55b; box-shadow: 0 0 0 4px rgba(34,165,91,.18); }
 .hero h1 { font-family: var(--serif); font-weight: 700; letter-spacing: -0.01em; line-height: 1.15; }
 .hero h1 > span { display: block; }
-.ht-q { color: var(--navy); font-size: clamp(28px, 3vw, 42px); }
-.ht-cond { color: var(--coral-dark); font-size: clamp(19px, 1.5vw, 22px); margin: 10px 0 0 clamp(0px, 2.6vw, 40px); line-height: 1.5; word-spacing: .12em; }
-.ht-cond > span { display: block; }
-.ht-q2 { margin-top: 28px; }
+.ht-q { color: var(--navy); font-size: clamp(28px, 2.9vw, 40px); }
+.ht-cond { color: var(--coral-dark); font-size: clamp(28px, 2.9vw, 40px); margin: 18px 0 0; }
+.ht-q2 { margin-top: 18px; }
 .lead { font-size: clamp(18px, 1.6vw, 20px); color: var(--muted); margin: 22px 0 32px; max-width: 560px; }
 .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; }
 .hero-trust { list-style: none; padding: 0; margin: 32px 0 0; display: flex; flex-wrap: wrap; gap: 10px 26px; font-weight: 600; font-size: 15px; color: var(--navy); }
@@ -265,8 +264,8 @@ h3 { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
 }
 @media (max-width: 680px) {
   .wrap { padding: 0 20px; }
-  .ht-cond > span { display: inline; }
-  .ht-cond { margin-left: 0; }
+  .eyebrow { display: block; border-radius: 16px; line-height: 1.5; padding: 8px 14px; }
+  .eyebrow .dot { display: inline-block; margin-right: 6px; vertical-align: 1px; }
   .topbar-phone { display: none; }
   .topbar-actions { gap: 10px; }
   .topbar-actions .btn-sm { padding: 10px 14px; }
