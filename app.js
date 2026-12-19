@@ -181,4 +181,9 @@
       if (document.body.contains(btn)) { btn.disabled = false; btn.textContent = 'Submit pre-registration'; }
     }
   });
+
+// Footnote link in the stats bar opens the gift card FAQ.
+document.querySelectorAll('a[href="#faq-gift"]').forEach(a => a.addEventListener('click', () => {
+  const d = document.getElementById('faq-gift'); if (d) d.open = true;
+}));
 })();
