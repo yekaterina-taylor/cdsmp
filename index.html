@@ -261,10 +261,12 @@
         <input id="phone" name="phone" type="tel" required autocomplete="tel">
       </div>
       <fieldset class="field full">
-        <legend>Which describes you? <span class="req">*</span></legend>
+        <legend>Which of the following describes you? <span class="req">*</span> <span class="optional">(Select all that apply.)</span></legend>
         <div class="choices">
-          <label class="choice"><input type="radio" name="eligibility" value="60 or older" required><span>I'm 60 or older</span></label>
-          <label class="choice"><input type="radio" name="eligibility" value="Under 60 with a disability"><span>I'm under 60 and living with a disability</span></label>
+          <label class="choice"><input type="checkbox" name="eligibility" value="60+ with a chronic condition"><span>I am 60 or older and living with a chronic health condition.</span></label>
+          <label class="choice"><input type="checkbox" name="eligibility" value="Under 60 with a disability and a chronic condition"><span>I am under 60 and living with both a disability and a chronic health condition.</span></label>
+          <label class="choice"><input type="checkbox" name="eligibility" value="Caregiver for someone 60+ with a chronic condition"><span>I am a caregiver for someone aged 60 or older who is living with a chronic health condition.</span></label>
+          <label class="choice"><input type="checkbox" name="eligibility" value="Caregiver for someone under 60 with a disability and a chronic condition"><span>I am a caregiver for someone under 60 who is living with both a disability and a chronic health condition.</span></label>
         </div>
       </fieldset>
       <div class="field full">
@@ -312,6 +314,6 @@
 <!-- SITE-FOOTER:END -->
 
 <script src="classes.js?v=3"></script>
-<script src="app.js?v=7"></script>
+<script src="app.js?v=8"></script>
 </body>
 </html>
