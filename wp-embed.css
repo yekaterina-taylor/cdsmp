@@ -140,6 +140,9 @@
   border-right: 2.5px solid var(--blue); border-bottom: 2.5px solid var(--blue); transform: rotate(45deg); transition: transform .2s; }
 #cdsmp .faq details[open] summary::after { transform: rotate(-135deg); margin-top: -3px; }
 #cdsmp .faq details p { margin: 0 0 24px; color: var(--muted); max-width: 720px; }
+#cdsmp .faq details p:has(+ .faq-list) { margin-bottom: 10px; }
+#cdsmp .faq-list { margin: 0 0 24px; padding-left: 22px; color: var(--muted); max-width: 720px; }
+#cdsmp .faq-list li { margin: 4px 0; }
 #cdsmp .register { padding: 104px 0; background: radial-gradient(900px 500px at 0% 0%, #1d4f8f 0%, transparent 60%), var(--navy); color: #fff; }
 #cdsmp .register-inner { display: grid; grid-template-columns: .8fr 1.2fr; gap: 64px; align-items: start; }
 #cdsmp .register h2 { color: #fff; }
