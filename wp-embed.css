@@ -252,6 +252,12 @@
 #cdsmp .notify-cta { flex-direction: column; align-items: flex-start; padding: 22px; }
 }
 #cdsmp .notify-cta a:focus-visible { outline-color: var(--gold); }
+#cdsmp .hero-side .hero-ctas { margin-top: 40px; justify-content: center; }
+#cdsmp .hero-copy .lead { margin-bottom: 0; }
+
+@container cdsmp (max-width: 760px) {
+#cdsmp .hero-side .hero-ctas { margin-top: 32px; justify-content: flex-start; }
+}
 
 
 /* WordPress theme guards */
