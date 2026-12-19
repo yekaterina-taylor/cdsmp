@@ -59,12 +59,12 @@
 #cdsmp .eyebrow .dot { width: 9px; height: 9px; border-radius: 50%; background: #22a55b; box-shadow: 0 0 0 4px rgba(34,165,91,.18); }
 #cdsmp .hero h1 { font-family: var(--serif); font-weight: 700; letter-spacing: -0.01em; line-height: 1.15; }
 #cdsmp .hero h1 > span { display: block; }
-#cdsmp .ht-q { color: var(--navy); font-size: clamp(40px, 4.6vw, 62px); line-height: 1.05; }
-#cdsmp .ht-cond { color: #111; font-size: clamp(20px, 1.8vw, 25px); font-weight: 600; line-height: 1.35; }
+#cdsmp .ht-q { color: var(--navy); font-size: clamp(40px, 4.4vw, 58px); line-height: 1.05; }
+#cdsmp .ht-cond { color: var(--navy); font-size: clamp(20px, 1.7vw, 24px); font-weight: 700; line-height: 1.35; }
 #cdsmp .ht-q2 { margin-top: 14px; }
-#cdsmp .lead { font-size: clamp(18px, 1.6vw, 20px); color: var(--muted); margin: 22px 0 32px; max-width: 560px; }
+#cdsmp .lead { font-size: 18px; color: var(--muted); margin: 20px 0 32px; max-width: 560px; }
 #cdsmp .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; }
-#cdsmp .hero-trust { list-style: none; padding: 0; margin: 32px 0 0; display: flex; flex-direction: column; gap: 10px; font-weight: 600; font-size: 15px; color: var(--navy); }
+#cdsmp .hero-trust { list-style: none; padding: 0; margin: 32px 0 0; display: flex; flex-direction: column; gap: 10px; font-weight: 600; font-size: 18px; color: var(--navy); }
 #cdsmp .hero-trust li { display: flex; align-items: center; gap: 8px; }
 #cdsmp .hero-trust svg { width: 20px; height: 20px; padding: 3px; border-radius: 50%; background: #dff3e7; fill: none; stroke: #1c8a4b; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 #cdsmp .hero-visual { position: relative; min-height: 440px; }
@@ -267,15 +267,16 @@
 #cdsmp .hero-side .hero-ctas { margin-left: 0; }
 }
 #cdsmp .hero-copy .ht-cond { font-family: var(--serif); font-weight: 700; margin: 0; }
-#cdsmp .cond-list { list-style: none; padding: 0; margin: 14px 0 22px; display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 8px 28px; color: #111; font-size: 17px; font-weight: 600; }
+#cdsmp .cond-list { list-style: none; padding: 0; margin: 14px 0 22px; display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 8px 28px; color: var(--navy); font-size: 18px; font-weight: 600; }
 #cdsmp .cond-list li { display: flex; align-items: center; gap: 9px; }
 #cdsmp .cond-list li::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--coral-btn); flex-shrink: 0; }
 #cdsmp .cond-list .cond-any { grid-column: 1 / -1; justify-self: center; }
 #cdsmp .hero .hero-title { margin: 0; }
 
 @container cdsmp (max-width: 760px) {
-#cdsmp .cond-list { grid-template-columns: repeat(2, auto); gap: 8px 22px; font-size: 16px; }
+#cdsmp .cond-list { grid-template-columns: repeat(2, auto); gap: 8px 22px; }
 }
+#cdsmp .hero-copy .hero-trust { margin-top: 24px; }
 
 
 /* WordPress theme guards */
