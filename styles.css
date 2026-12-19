@@ -23,7 +23,7 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 body {
   margin: 0; font-family: var(--sans); color: var(--ink); background: #fff;
   font-size: 17px; line-height: 1.65; -webkit-font-smoothing: antialiased;
@@ -57,9 +57,9 @@ h3 { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
 /* @site-only:start */
 /* ---------- Top bar ---------- */
 .topbar { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
-.topbar-inner { display: flex; align-items: center; gap: 32px; height: 76px; }
+.topbar-inner { display: flex; align-items: center; gap: 32px; height: 80px; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
-.brand img { height: 52px; width: auto; display: block; }
+.brand img { height: 46px; width: auto; max-width: none; display: block; }
 .brand-mark { width: 38px; height: 38px; }
 .brand-text { font-weight: 800; font-size: 22px; color: var(--blue); letter-spacing: -0.03em; }
 .brand-text span { color: var(--coral); }
@@ -76,7 +76,8 @@ h3 { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
 .footer a { color: rgba(255,255,255,.85); text-decoration: none; line-height: 2; }
 .footer a:hover { color: #fff; }
 .footer p { margin: 14px 0 0; max-width: 440px; }
-.brand-light { display: inline-flex; background: #fff; border-radius: 14px; padding: 10px 16px; }
+.brand-light { display: inline-flex; background: #fff; border-radius: 12px; padding: 12px 18px; }
+.brand-light img { height: 48px; }
 .brand-light .brand-text { color: #fff; }
 .brand-light .brand-text span { color: #ff8a8e; }
 .footer-base { border-top: 1px solid rgba(255,255,255,.12); margin-top: 48px; padding-top: 22px; padding-bottom: 22px; font-size: 14px; }
@@ -235,6 +236,8 @@ h3 { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
 @media (max-width: 680px) {
   .wrap { padding: 0 20px; }
   .topbar-phone { display: none; }
+  .topbar-inner { height: 72px; }
+  .brand img { height: 40px; }
   .hero { padding: 48px 0 64px; }
   .hero-visual { min-height: 400px; }
   .hero-panel { left: 0; }
