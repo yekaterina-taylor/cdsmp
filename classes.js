@@ -15,39 +15,15 @@ const SITE_CONFIG = {
 
 const CLASSES = [
   {
-    id: 'class-1',
-    name: '[Class name, e.g. Thursday Afternoon Group]',
-    format: 'Zoom',                       // "Zoom" or "In person"
-    location: '',                         // for in-person classes, e.g. "123 Main St, Hartford"
-    startDate: '[Day], [Month] [DD], 2027',
-    time: '[0:00] pm – [0:00] pm',
+    id: 'plainfield-2027-01',
+    name: 'Plainfield Senior Center',
+    format: 'In person',                  // "Zoom" or "In person"
+    location: '482 Norwich Road, Plainfield, CT 06374',
+    startDate: 'Thursday, January 14, 2027',
+    time: '1:00 pm – 3:30 pm',
     weeks: 6,
     language: 'English',
     status: 'open',
-    note: '[Optional short note, e.g. "Hosted with Partner Organization"]',
-  },
-  {
-    id: 'class-2',
-    name: '[Class name, e.g. Tuesday Morning Group]',
-    format: 'Zoom',
-    location: '',
-    startDate: '[Day], [Month] [DD], 2027',
-    time: '[0:00] am – [0:00] am',
-    weeks: 6,
-    language: 'English',
-    status: 'open',
-    note: '',
-  },
-  {
-    id: 'class-3',
-    name: '[Class name, e.g. Spanish-Language Group]',
-    format: 'In person',
-    location: '[Address or venue name]',
-    startDate: '[Day], [Month] [DD], 2027',
-    time: '[0:00] pm – [0:00] pm',
-    weeks: 6,
-    language: 'Spanish',
-    status: 'soon',
     note: '',
   },
 ];
