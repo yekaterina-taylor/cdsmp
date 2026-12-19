@@ -100,10 +100,10 @@ h3 { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
 .eyebrow { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 22px; padding: 7px 16px 7px 12px;
   background: #fff; border: 1px solid var(--line); border-radius: 999px; font-weight: 700; font-size: 14px; color: var(--navy); box-shadow: var(--shadow); }
 .eyebrow .dot { width: 9px; height: 9px; border-radius: 50%; background: #22a55b; box-shadow: 0 0 0 4px rgba(34,165,91,.18); }
-.hero h1 { font-family: var(--sans); font-weight: 800; text-transform: uppercase; letter-spacing: -0.01em; line-height: 1.15; }
+.hero h1 { font-family: var(--serif); font-weight: 700; text-transform: uppercase; letter-spacing: 0; line-height: 1.15; }
 .hero h1 > span { display: block; }
 .ht-q { color: var(--navy); font-size: clamp(28px, 3vw, 42px); }
-.ht-cond { color: var(--coral-dark); font-size: clamp(19px, 1.5vw, 22px); margin: 10px 0 0 clamp(0px, 2.6vw, 40px); line-height: 1.25; }
+.ht-cond { color: var(--coral-dark); font-size: clamp(19px, 1.5vw, 22px); margin: 10px 0 0 clamp(0px, 2.6vw, 40px); line-height: 1.5; word-spacing: .22em; }
 .ht-cond > span { display: block; }
 .ht-q2 { margin-top: 28px; }
 .lead { font-size: clamp(18px, 1.6vw, 20px); color: var(--muted); margin: 22px 0 32px; max-width: 560px; }
