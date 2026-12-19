@@ -113,6 +113,8 @@
 #cdsmp .benefits { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 #cdsmp .benefits li { display: flex; gap: 16px; align-items: flex-start; padding: 22px; border-radius: 16px; border: 1px solid var(--line); background: #fff; font-weight: 600; color: var(--navy); line-height: 1.45; transition: border-color .2s, box-shadow .2s; }
 #cdsmp .benefits li:hover { border-color: #c8d9ec; box-shadow: var(--shadow); }
+#cdsmp .benefits h3 { font-size: 19px; color: var(--navy); margin: 0; }
+#cdsmp .benefits li p { margin: 4px 0 0; font-weight: 500; color: var(--muted); font-size: 17px; }
 #cdsmp .benefits svg { width: 44px; height: 44px; padding: 11px; border-radius: 12px; background: #fdecec; fill: none; stroke: var(--coral); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 #cdsmp .class-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; }
 #cdsmp .class-card { background: #fff; border-radius: var(--radius); border: 1px solid var(--line); box-shadow: var(--shadow); display: flex; flex-direction: column; overflow: hidden; transition: transform .2s, box-shadow .2s; }

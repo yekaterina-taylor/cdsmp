@@ -165,6 +165,8 @@ h3 { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
 .benefits { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .benefits li { display: flex; gap: 16px; align-items: flex-start; padding: 22px; border-radius: 16px; border: 1px solid var(--line); background: #fff; font-weight: 600; color: var(--navy); line-height: 1.45; transition: border-color .2s, box-shadow .2s; }
 .benefits li:hover { border-color: #c8d9ec; box-shadow: var(--shadow); }
+.benefits h3 { font-size: 19px; color: var(--navy); margin: 0; }
+.benefits li p { margin: 4px 0 0; font-weight: 500; color: var(--muted); font-size: 17px; }
 .benefits svg { width: 44px; height: 44px; padding: 11px; border-radius: 12px; background: #fdecec; fill: none; stroke: var(--coral); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
 /* ---------- Classes ---------- */
