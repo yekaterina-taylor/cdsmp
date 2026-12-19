@@ -15,6 +15,18 @@ const SITE_CONFIG = {
 
 const CLASSES = [
   {
+    id: 'zoom-2027-01-mon',
+    name: 'Monday Afternoon Zoom Class',
+    format: 'Zoom',
+    location: '',
+    startDate: 'Monday, January 11, 2027',
+    time: '4:00 pm – 6:30 pm',
+    weeks: 6,
+    language: 'English',
+    status: 'open',
+    note: '',
+  },
+  {
     id: 'plainfield-2027-01',
     name: 'Plainfield Senior Center',
     format: 'In person',                  // "Zoom" or "In person"
