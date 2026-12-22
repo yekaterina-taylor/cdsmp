@@ -36,10 +36,11 @@ Until this is done, the form asks visitors to call (203) 361-6642 instead.
 
 ## Adding the page to WordPress
 
-Paste the contents of [`wordpress-snippet.html`](wordpress-snippet.html) into a **Custom HTML** block on a WordPress page
-(a full-width page template looks best). It loads its styles and the class list from this site, so class updates appear there automatically.
+The WordPress site uses Elementor. Follow [wordpress/README.md](wordpress/README.md) to import
+[`wordpress/cdsmp-elementor-template.json`](wordpress/cdsmp-elementor-template.json) as editable Elementor widgets.
 
-If you change the design (`index.html` or `styles.css`), run `python3 tools/build-wordpress.py` to regenerate the WordPress files.
+To rebuild the template after changing the site, run `python3 tools/elementor/build.py`.
+The design for the WordPress version is in `tools/elementor/elementor.css`; the form script is `tools/elementor/form.js`.
 
 ## Files
 
