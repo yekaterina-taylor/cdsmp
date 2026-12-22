@@ -1,6 +1,6 @@
 (function () {
   /* Paste your Google Apps Script web app URL between the quotes (it ends in /exec). */
-  var SCRIPT_URL = 'PASTE_YOUR_WEB_APP_URL_HERE';
+  var SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbweUqoYnCQnxIcGo9lW5eNA4Fz4WbuoypAA1eEh6sKFpTS02G7_m7jIWw3mfFUOTEGd/exec';
   var form = document.getElementById('regForm');
   if (!form || form.dataset.ready) return;
   form.dataset.ready = '1';
