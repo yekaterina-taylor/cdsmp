@@ -3,7 +3,7 @@ Run from the repository folder:  python3 tools/build-wordpress.py
 Creates wp-embed.css (styles scoped to #cdsmp) and wordpress-snippet.html."""
 import re
 
-SITE = 'https://yekaterina-taylor.github.io/CDSMP'
+SITE = 'https://yekaterina-taylor.github.io/cdsmp'
 S = '#cdsmp'
 
 css = open('styles.css').read()
@@ -60,6 +60,8 @@ open('wp-embed.css', 'w').write('/* AUTO-GENERATED from styles.css by tools/buil
 
 html = open('index.html').read()
 body = html[html.index('<!-- WP:START -->') + 17:html.index('<!-- WP:END -->')].strip()
+# make relative image paths absolute so they load inside WordPress
+body = re.sub(r'(src|href)="(?!https?:|#|mailto:|tel:|data:)([^"]+)"', lambda m: f'{m.group(1)}="{SITE}/{m.group(2)}"', body)
 fonts = re.search(r'<link href="(https://fonts\.googleapis\.com[^"]+)"', html).group(1)
 snippet = f'''<!-- CDSMP pre-registration page. Paste into a WordPress "Custom HTML" block.
      Classes are edited in classes.js on GitHub and load from {SITE}/ -->
