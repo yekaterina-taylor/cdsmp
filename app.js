@@ -178,7 +178,7 @@
         form.innerHTML = `<div class="reg-success">
           <span class="check"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>
           <h3>Thank you, ${first}!</h3>
-          <p>You're pre-registered. We'll be in touch soon to confirm your spot.</p></div>`;
+          <p>You're pre-registered. Please save the date of your class and plan to attend.</p></div>`;
       } else {
         show(data.error || 'Something went wrong. Please try again.', false);
       }
