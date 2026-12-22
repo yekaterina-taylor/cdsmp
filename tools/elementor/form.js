@@ -91,7 +91,7 @@
       .then(function (data) {
         if (data.ok) {
           var first = esc(f.fullName.value.trim().split(' ')[0]);
-          form.innerHTML = '<div class="reg-success"><span class="check"></span><h3>Thank you, ' + first + '!</h3><p>You\u2019re pre-registered. We\u2019ll be in touch soon to confirm your spot.</p></div>';
+          form.innerHTML = '<div class="reg-success"><span class="check"></span><h3>Thank you, ' + first + '!</h3><p>You\u2019re pre-registered. Please save the date of your class and plan to attend.</p></div>';
         } else { show(data.error || 'Something went wrong. Please try again.', false); }
       })
       .catch(function () { show('Could not submit right now. Please try again, or call (203) 361-6642.', false); })
