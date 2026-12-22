@@ -4,7 +4,7 @@ The website for **Monitor My Health's free 6-week Chronic Disease Self-Managemen
 Visitors learn about the program, check eligibility, browse upcoming classes and pre-register online.
 Each pre-registration is saved as a new row in a Google Sheet.
 
-**Live site:** https://yekaterina-taylor.github.io/CDSMP/
+**Live site:** https://yekaterina-taylor.github.io/cdsmp/
 
 ---
 
