@@ -3,7 +3,7 @@
 ## Part 1: Add the page (about 5 minutes)
 
 1. Download **cdsmp-elementor-template.json**.
-2. In the WordPress dashboard, go to **Templates → Saved Templates** and click **Import Templates**. Choose the file and click **Import Now**.
+2. In the WordPress dashboard's left menu, hover over **Elementor** and click **Templates** (on some versions it's **Saved Templates**). At the top, click **Import Templates**. Choose the file and click **Import Now**.
 3. Go to **Pages → Add New**. Give the page a title, for example *CDSMP (new)*, and click **Edit with Elementor**.
 4. In the empty page, click the **folder icon** ("Add Template"). Open **My Templates**, find **CDSMP pre-registration page**, and click **Insert**. If Elementor asks whether to apply the template's page settings, choose **Yes**.
 5. Click the **gear icon** (Page Settings) and set **Page Layout** to **Elementor Full Width**. This lets the colored bands stretch edge to edge.
