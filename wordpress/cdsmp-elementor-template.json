@@ -1,0 +1,1862 @@
+{
+ "version": "0.4",
+ "title": "CDSMP pre-registration page",
+ "type": "page",
+ "page_settings": {
+  "page_template": "elementor_header_footer"
+ },
+ "content": [
+  {
+   "id": "1b51f06",
+   "elType": "section",
+   "settings": {
+    "gap": "no",
+    "css_classes": "cdsmp cdsmp-hero",
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "stretch_section": "section-stretched"
+   },
+   "elements": [
+    {
+     "id": "a42a6f1",
+     "elType": "column",
+     "settings": {
+      "_column_size": 58,
+      "_inline_size": 58,
+      "_inline_size_tablet": 100,
+      "css_classes": "cdsmp-hero-copy"
+     },
+     "elements": [
+      {
+       "id": "98e9083",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap\">\n<style>\n/* CDSMP page design for Elementor. Change the colors here to restyle the page. */\n.cdsmp {\n  --navy: #0e2a52; --blue: #2f7fc1; --blue-soft: #e8f1fa; --blue-text: #1f6aa8;\n  --coral: #e5484d; --coral-btn: #c13238; --coral-btn-hover: #a5272c; --coral-text: #b42d32;\n  --gold: #f6b740; --cream: #fff7e8; --ink: #1b2a41; --muted: #46566b; --line: #e3e9f1; --tint: #f5f8fc;\n  --radius: 18px; --shadow: 0 1px 2px rgba(14,42,82,.06), 0 8px 24px rgba(14,42,82,.08); --shadow-lg: 0 24px 60px rgba(14,42,82,.18);\n  --serif: 'Fraunces', Georgia, serif; --sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;\n  font-family: var(--sans); color: var(--ink); font-size: 18px; line-height: 1.65; -webkit-font-smoothing: antialiased;\n}\n.elementor-widget.cdsmp-style { display: none; }\n.cdsmp, .cdsmp *, .cdsmp *::before, .cdsmp *::after { box-sizing: border-box; }\nhtml { scroll-behavior: smooth; }\n.cdsmp .elementor-widget-wrap { padding: 0 !important; }\n.cdsmp .elementor-widget:not(:last-child) { margin-bottom: 0; margin-block-end: 0; }\n.cdsmp .elementor-widget { --kit-widget-spacing: 0px; }\n.cdsmp .elementor-container { padding: 0 28px; }\n.cdsmp .elementor-inner-section .elementor-container { padding: 0; }\n.cdsmp :is(p, li, a, span, strong, input, select, textarea, button, label, legend) { font-family: var(--sans); }\n.cdsmp .elementor-widget-text-editor, .cdsmp .elementor-widget-text-editor p { color: inherit; font-size: inherit; line-height: inherit; font-family: var(--sans); }\n.cdsmp .elementor-widget-text-editor p { margin: 0; }\n.cdsmp .elementor-heading-title { font-family: var(--sans); color: var(--navy); line-height: 1.2; text-transform: none; letter-spacing: normal; }\n.cdsmp a { text-decoration: none; }\n.cdsmp a:focus-visible, .cdsmp .elementor-tab-title:focus-visible { outline: 3px solid var(--blue-text); outline-offset: 3px; }\n/* Shared */\n.cdsmp.cdsmp-section { padding: 104px 0; }\n.cdsmp.cdsmp-tint { background: var(--tint); }\n.cdsmp .cdsmp-kicker .elementor-heading-title { margin: 0 0 12px; font-size: 16px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--blue-text); }\n.cdsmp .cdsmp-kicker-gold .elementor-heading-title { color: var(--gold); }\n.cdsmp .cdsmp-h2 .elementor-heading-title { font-family: var(--serif); font-weight: 700; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.15; letter-spacing: -0.02em; color: var(--navy); max-width: 720px; }\n.cdsmp .cdsmp-h2-light .elementor-heading-title { color: #fff; }\n.cdsmp .cdsmp-head-gap { margin-bottom: 52px !important; }\n.cdsmp .cdsmp-sub { font-size: 19px; color: var(--muted); margin-top: 18px; max-width: 720px; }\n.cdsmp .cdsmp-h3 .elementor-heading-title { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; color: var(--navy); }\n.cdsmp .cdsmp-muted { color: var(--muted); margin-top: 10px; }\n/* Buttons */\n.cdsmp .cdsmp-btn .elementor-button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; white-space: nowrap;\n  font: 700 17px/1 var(--sans); padding: 16px 26px; border-radius: 999px; border: 2px solid transparent;\n  background: var(--coral-btn); color: #fff; fill: #fff; box-shadow: 0 6px 18px rgba(193,50,56,.28); transition: background .2s, transform .2s, border-color .2s; }\n.cdsmp .cdsmp-btn .elementor-button:hover, .cdsmp .cdsmp-btn .elementor-button:focus { background: var(--coral-btn-hover); color: #fff; transform: translateY(-1px); }\n.cdsmp .cdsmp-btn .elementor-button-content-wrapper { display: flex; align-items: center; justify-content: center; gap: 10px; }\n.cdsmp .cdsmp-btn .elementor-button-text { font: inherit; color: inherit; }\n.cdsmp .cdsmp-ghost .elementor-button { background: #fff; color: var(--navy); fill: var(--navy); border-color: var(--line); box-shadow: none; }\n.cdsmp .cdsmp-ghost .elementor-button:hover, .cdsmp .cdsmp-ghost .elementor-button:focus { background: #fff; color: var(--navy); border-color: var(--navy); }\n.cdsmp .cdsmp-ghost .elementor-button-icon i, .cdsmp .cdsmp-ghost .elementor-button-icon svg { font-size: 16px; width: 16px; height: 16px; color: var(--navy); fill: var(--navy); }\n.cdsmp .cdsmp-full .elementor-button { width: 100%; }\n/* Hero */\n.cdsmp.cdsmp-hero { padding: 80px 0 96px; background: radial-gradient(1200px 500px at 85% -10%, var(--blue-soft), transparent 60%), linear-gradient(#fff, #fbfcfe); overflow: hidden; }\n.cdsmp-hero .cdsmp-hero-copy { padding-right: 64px; }\n.cdsmp .cdsmp-kicker-hero .elementor-heading-title { display: flex; align-items: center; gap: 12px; margin: 0 0 10px; font-size: 16px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #1c7a43; }\n.cdsmp .cdsmp-kicker-hero .elementor-heading-title::before { content: \"\"; width: 32px; height: 3px; border-radius: 3px; background: #22a55b; flex-shrink: 0; }\n.cdsmp .cdsmp-h1 .elementor-heading-title { font-family: var(--serif); font-weight: 700; font-size: clamp(32px, 3.5vw, 46px); line-height: 1.08; letter-spacing: -0.02em; color: var(--navy); margin: 0; }\n.cdsmp .cdsmp-hero-q .elementor-heading-title { margin-top: 22px; font-size: 21px; font-weight: 700; line-height: 1.35; color: var(--navy); }\n.cdsmp .cdsmp-chips { margin-top: 14px; max-width: 600px; }\n.cdsmp .cdsmp-chips .elementor-icon-list-items { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }\n.cdsmp .cdsmp-chips .elementor-icon-list-item { margin: 0 !important; padding: 7px 14px; border-radius: 999px; background: #eaf2fb; }\n.cdsmp .cdsmp-chips .elementor-icon-list-item::after { display: none; }\n.cdsmp .cdsmp-chips .elementor-icon-list-icon { display: none; }\n.cdsmp .cdsmp-chips .elementor-icon-list-text { color: var(--navy); font-size: 17px; font-weight: 600; line-height: 1.3; padding: 0; }\n.cdsmp .cdsmp-lead { margin-top: 36px; font-size: 20px; line-height: 1.6; max-width: 580px; color: var(--navy); }\n.cdsmp .cdsmp-checks { margin-top: 38px; max-width: 580px; }\n.cdsmp .cdsmp-checks .elementor-icon-list-items { display: flex; flex-direction: column; gap: 12px; margin: 0; padding: 0; list-style: none; }\n.cdsmp .cdsmp-checks .elementor-icon-list-item { align-items: flex-start; gap: 12px; margin: 0 !important; padding: 0 !important; }\n.cdsmp .cdsmp-checks .elementor-icon-list-icon { display: inline-grid; place-items: center; flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%; background: #dff3e7; margin-top: 2px; }\n.cdsmp .cdsmp-checks .elementor-icon-list-icon i, .cdsmp .cdsmp-checks .elementor-icon-list-icon svg { font-size: 11px; width: 11px; height: 11px; color: #1c8a4b; fill: #1c8a4b; }\n.cdsmp .cdsmp-checks .elementor-icon-list-text { font-size: 18px; font-weight: 600; line-height: 1.4; color: var(--navy); padding: 0; }\n.cdsmp .cdsmp-hero-side .elementor-widget-wrap { position: relative; }\n.cdsmp .cdsmp-photo { margin-left: 30px; }\n.cdsmp .cdsmp-photo img { display: block; width: 100%; height: 400px; object-fit: cover; object-position: 50% 35%; border-radius: 28px; box-shadow: var(--shadow-lg); max-width: none; }\n.cdsmp .cdsmp-next { position: relative; z-index: 2; width: min(330px, 80%) !important; margin-top: -60px; }\n.cdsmp .cdsmp-next .elementor-heading-title { background: #fff; border-radius: var(--radius); padding: 22px 84px 22px 24px; box-shadow: var(--shadow-lg); font-weight: 800; font-size: 19px; line-height: 1.3; color: var(--navy); }\n.cdsmp .cdsmp-gift { position: absolute !important; z-index: 3; right: -8px; top: 274px; width: 156px !important; height: 156px; border-radius: 50%; background: var(--gold);\n  display: flex; align-items: center; justify-content: center; text-align: center; padding: 18px; color: #3d2a00; box-shadow: 0 14px 30px rgba(246,183,64,.45); transform: rotate(-6deg); }\n.cdsmp .cdsmp-gift p { font-size: 14px; font-weight: 700; line-height: 1.3; color: #3d2a00; }\n.cdsmp .cdsmp-gift strong { display: block; font-family: var(--serif); font-size: 40px; line-height: 1; margin-bottom: 6px; color: #3d2a00; }\n.cdsmp .cdsmp-cta1 { margin-top: 40px; }\n.cdsmp .cdsmp-hero-side .cdsmp-btn { max-width: 420px; margin-left: auto; margin-right: auto; }\n.cdsmp .cdsmp-hero-side .cdsmp-ghost { margin-top: 14px; }\n/* Stats */\n.cdsmp.cdsmp-stats { background: var(--navy); }\n.cdsmp .cdsmp-stat { padding: 30px 20px; text-align: center; border-left: 1px solid rgba(255,255,255,.12); }\n.cdsmp .cdsmp-stat:first-child { border-left: 0; }\n.cdsmp .cdsmp-stat-num .elementor-heading-title { font-family: var(--serif); font-weight: 700; font-size: 36px; line-height: 1.1; color: var(--gold); }\n.cdsmp .cdsmp-stat-label, .cdsmp .cdsmp-stat-label .elementor-heading-title { font-size: 16px; font-weight: 400; color: rgba(255,255,255,.88); line-height: 1.5; }\n.cdsmp .cdsmp-stat-label { margin-top: 4px; }\n.cdsmp .footnote-link { color: inherit; font-weight: 800; margin-left: 1px; }\n/* How it works */\n.cdsmp .cdsmp-steps { margin-top: 52px; }\n.cdsmp .cdsmp-steps .elementor-container { gap: 24px; }\n.cdsmp .cdsmp-step > .elementor-widget-wrap { flex-direction: column; flex-wrap: nowrap; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 32px !important; box-shadow: var(--shadow); align-content: flex-start; }\n.cdsmp .cdsmp-step-num { width: auto !important; }\n.cdsmp .cdsmp-step-num .elementor-heading-title { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: var(--blue-soft); color: var(--blue-text); font-weight: 800; font-size: 18px; margin-bottom: 20px; }\n/* Eligibility */\n.cdsmp .cdsmp-elig-text { padding-right: 64px; align-self: center; }\n.cdsmp .cdsmp-elig-card > .elementor-widget-wrap { background: #fff; border-radius: 24px; padding: 34px !important; box-shadow: var(--shadow-lg); border: 1px solid var(--line); }\n.cdsmp .cdsmp-elig-title .elementor-heading-title { margin: 0 0 22px; font-weight: 600; font-size: 18px; line-height: 1.5; color: var(--navy); }\n.cdsmp .cdsmp-elig { padding: 18px; border-radius: 14px; background: var(--tint); }\n.cdsmp .cdsmp-elig .elementor-icon-box-wrapper { display: flex; align-items: center; gap: 16px; text-align: left; }\n.cdsmp .cdsmp-elig .elementor-icon-box-icon { margin: 0 !important; flex-shrink: 0; line-height: 0; }\n.cdsmp .cdsmp-elig .elementor-icon { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 14px; background: var(--navy); color: #fff; fill: #fff; font-size: 24px; }\n.cdsmp .cdsmp-elig .elementor-icon svg { width: 24px; height: 24px; }\n.cdsmp .cdsmp-elig-60 .elementor-icon i, .cdsmp .cdsmp-elig-60 .elementor-icon svg { display: none; }\n.cdsmp .cdsmp-elig-60 .elementor-icon::before { content: \"60+\"; font: 800 17px var(--sans); color: #fff; }\n.cdsmp .cdsmp-elig .elementor-icon-box-title { margin: 0; font-size: 18px; font-weight: 700; line-height: 1.35; color: var(--navy); font-family: var(--sans); }\n.cdsmp .cdsmp-elig .elementor-icon-box-description { margin: 2px 0 0; font-size: 17px; line-height: 1.5; color: var(--muted); }\n.cdsmp .cdsmp-or .elementor-heading-title { text-align: center; font-size: 16px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); padding: 10px 0; }\n/* Classes */\n.cdsmp .cdsmp-incentive { margin-top: 22px; max-width: 760px; }\n.cdsmp .cdsmp-incentive .elementor-icon-list-items { margin: 0; padding: 0; list-style: none; }\n.cdsmp .cdsmp-incentive .elementor-icon-list-item { align-items: center; gap: 14px; padding: 16px 20px !important; border-radius: 14px; background: #fdf1d8; }\n.cdsmp .cdsmp-incentive .elementor-icon-list-icon i, .cdsmp .cdsmp-incentive .elementor-icon-list-icon svg { font-size: 24px; width: 24px; height: 24px; color: var(--coral-text); fill: var(--coral-text); }\n.cdsmp .cdsmp-incentive .elementor-icon-list-text { color: var(--navy); font-weight: 600; font-size: 17px; line-height: 1.5; padding: 0; }\n.cdsmp .cdsmp-cards { margin-top: 52px; }\n.cdsmp .cdsmp-cards .elementor-container { gap: 24px; }\n.cdsmp .cdsmp-card > .elementor-widget-wrap { flex-direction: column; flex-wrap: nowrap; background: #fff; border-radius: var(--radius); border: 1px solid var(--line); box-shadow: var(--shadow); padding: 26px !important; align-content: flex-start; transition: transform .2s, box-shadow .2s; }\n.cdsmp .cdsmp-card > .elementor-widget-wrap:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }\n.cdsmp .cdsmp-tag { width: auto !important; }\n.cdsmp .cdsmp-tag .elementor-heading-title { display: inline-block; margin-bottom: 14px; font-size: 15px; font-weight: 700; padding: 5px 12px; border-radius: 999px; background: var(--blue-soft); color: var(--navy); line-height: 1.4; }\n.cdsmp .cdsmp-class-name .elementor-heading-title { font-size: 20px; font-weight: 800; color: var(--navy); line-height: 1.3; letter-spacing: -0.01em; }\n.cdsmp .cdsmp-class-details { margin-top: 12px; }\n.cdsmp .cdsmp-class-details .elementor-icon-list-items { margin: 0; padding: 0; list-style: none; }\n.cdsmp .cdsmp-class-details .elementor-icon-list-item { align-items: flex-start; gap: 12px; padding: 9px 0 !important; margin: 0 !important; border-bottom: 1px dashed var(--line); }\n.cdsmp .cdsmp-class-details .elementor-icon-list-item:last-child { border-bottom: 0; }\n.cdsmp .cdsmp-class-details .elementor-icon-list-icon { margin-top: 3px; }\n.cdsmp .cdsmp-class-details .elementor-icon-list-icon i, .cdsmp .cdsmp-class-details .elementor-icon-list-icon svg { font-size: 17px; width: 17px; height: 17px; color: var(--blue); fill: var(--blue); }\n.cdsmp .cdsmp-class-details .elementor-icon-list-text { font-size: 18px; line-height: 1.5; color: var(--ink); padding: 0; }\n.cdsmp .cdsmp-class-note { margin-top: 8px; padding: 12px 14px; border-radius: 10px; background: var(--cream); font-size: 17px; color: #6a4b00; }\n.cdsmp .cdsmp-prereg { margin-top: 18px !important; }\n.cdsmp .cdsmp-card .cdsmp-prereg { margin-top: auto !important; padding-top: 18px; }\n.cdsmp .cdsmp-notify-box { margin-top: 40px; }\n.cdsmp .cdsmp-notify-box > .elementor-container { align-items: center; gap: 24px; padding: 32px 36px; border-radius: 20px; background: var(--navy); box-shadow: 0 14px 34px rgba(16,42,84,.22); }\n.cdsmp .cdsmp-notify-title .elementor-heading-title { margin: 0 0 8px; font-family: var(--serif); font-size: 28px; font-weight: 700; color: #fff; }\n.cdsmp .cdsmp-notify-text { color: #dbe4f0; font-size: 18px; max-width: 640px; }\n.cdsmp .cdsmp-notify-action { justify-content: flex-end; }\n.cdsmp .cdsmp-notify-action .elementor-widget-wrap { justify-content: flex-end; align-content: center; }\n.cdsmp .cdsmp-notify { width: auto !important; }\n.cdsmp .cdsmp-notify .elementor-button:focus-visible { outline-color: var(--gold); }\n/* Benefits */\n.cdsmp .cdsmp-benefits .elementor-container { gap: 18px; }\n.cdsmp .cdsmp-benefits + .cdsmp-benefits { margin-top: 18px; }\n.cdsmp .cdsmp-benefit { height: 100%; padding: 22px; border-radius: 16px; border: 1px solid var(--line); background: #fff; transition: border-color .2s, box-shadow .2s; }\n.cdsmp .cdsmp-benefit:hover { border-color: #c8d9ec; box-shadow: var(--shadow); }\n.cdsmp .cdsmp-benefit .elementor-icon-box-wrapper { display: flex; align-items: flex-start; gap: 16px; text-align: left; }\n.cdsmp .cdsmp-benefit .elementor-icon-box-icon { margin: 0 !important; flex-shrink: 0; line-height: 0; }\n.cdsmp .cdsmp-benefit .elementor-icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: #fdecec; color: var(--coral); fill: var(--coral); font-size: 20px; }\n.cdsmp .cdsmp-benefit .elementor-icon svg { width: 20px; height: 20px; }\n.cdsmp .cdsmp-benefit .elementor-icon-box-title { margin: 0; font-size: 19px; font-weight: 700; line-height: 1.35; color: var(--navy); font-family: var(--sans); }\n.cdsmp .cdsmp-benefit .elementor-icon-box-description { margin: 4px 0 0; font-size: 18px; font-weight: 500; line-height: 1.45; color: var(--muted); }\n/* FAQ */\n.cdsmp .cdsmp-faq .elementor-toggle-item { border-bottom: 1px solid var(--line); margin: 0 !important; }\n.cdsmp .cdsmp-faq .elementor-tab-title { display: flex; flex-direction: row-reverse; justify-content: space-between; align-items: center; gap: 16px; padding: 24px 8px 24px 0; border: 0 !important; background: none; cursor: pointer; }\n.cdsmp .cdsmp-faq .elementor-toggle-title { font-weight: 700; font-size: 19px; line-height: 1.4; color: var(--navy) !important; }\n.cdsmp .cdsmp-faq .elementor-toggle-icon { float: none !important; width: auto !important; color: var(--blue); fill: var(--blue); }\n.cdsmp .cdsmp-faq .elementor-toggle-icon i, .cdsmp .cdsmp-faq .elementor-toggle-icon svg { font-size: 16px; width: 16px; height: 16px; color: var(--blue); fill: var(--blue); }\n.cdsmp .cdsmp-faq .elementor-tab-content { padding: 0 0 24px; border: 0 !important; color: var(--muted); font-size: 18px; line-height: 1.65; max-width: 720px; }\n.cdsmp .cdsmp-faq .elementor-tab-content p { margin: 0 0 10px; color: var(--muted); }\n.cdsmp .cdsmp-faq .elementor-tab-content p:last-child { margin-bottom: 0; }\n.cdsmp .cdsmp-faq .elementor-tab-content ul { margin: 0; padding-left: 22px; }\n.cdsmp .cdsmp-faq .elementor-tab-content li { margin: 4px 0; }\n/* Register */\n.cdsmp.cdsmp-register { padding: 104px 0; background: radial-gradient(900px 500px at 0% 0%, #1d4f8f 0%, transparent 60%), var(--navy); color: #fff; }\n.cdsmp .cdsmp-register-intro { padding-right: 64px; }\n.cdsmp .cdsmp-register-sub { font-size: 19px; color: rgba(255,255,255,.82); margin: 18px 0 32px !important; }\n.cdsmp .cdsmp-contact .elementor-icon-list-items { display: flex; flex-direction: column; gap: 14px; margin: 0; padding: 0; list-style: none; }\n.cdsmp .cdsmp-contact .elementor-icon-list-item { margin: 0 !important; padding: 0 !important; }\n.cdsmp .cdsmp-contact .elementor-icon-list-item a { display: inline-flex; align-items: center; gap: 12px; color: #fff; }\n.cdsmp .cdsmp-contact .elementor-icon-list-icon { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; background: rgba(255,255,255,.1); flex-shrink: 0; }\n.cdsmp .cdsmp-contact .elementor-icon-list-icon i, .cdsmp .cdsmp-contact .elementor-icon-list-icon svg { font-size: 18px; width: 18px; height: 18px; color: var(--gold); fill: var(--gold); }\n.cdsmp .cdsmp-contact .elementor-icon-list-text { color: #fff; font-weight: 700; font-size: 18px; word-break: break-word; padding: 0; }\n.cdsmp .cdsmp-register a:focus-visible { outline-color: var(--gold); }\n/* Form */\n.cdsmp .reg-form { background: #fff; color: var(--ink); border-radius: 24px; padding: 40px; box-shadow: var(--shadow-lg); display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 0; font-size: 18px; line-height: 1.5; }\n.cdsmp .reg-form .full { grid-column: 1 / -1; }\n.cdsmp .reg-form .field { display: flex; flex-direction: column; min-width: 0; border: 0; padding: 0; margin: 0; }\n.cdsmp .reg-form .field > label, .cdsmp .reg-form .field > legend { font-weight: 700; font-size: 17px; color: var(--navy); margin: 0 0 8px; padding: 0; }\n.cdsmp .reg-form .req { color: var(--coral-text); }\n.cdsmp .reg-form .optional { font-weight: 500; color: var(--muted); }\n.cdsmp .reg-form input:not([type=radio]):not([type=checkbox]), .cdsmp .reg-form select { width: 100%; height: auto; font: 500 17px var(--sans); color: var(--ink); background-color: #fff;\n  border: 1.5px solid #8a9bb0; border-radius: 12px; padding: 13px 15px; margin: 0; box-shadow: none; transition: border-color .2s, box-shadow .2s; }\n.cdsmp .reg-form select { appearance: none; -webkit-appearance: none; padding-right: 40px;\n  background-image: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%232f7fc1' stroke-width='2'/%3E%3C/svg%3E\");\n  background-repeat: no-repeat; background-position: right 15px center; }\n.cdsmp .reg-form input:focus, .cdsmp .reg-form select:focus { outline: 3px solid var(--blue-text); outline-offset: 2px; border-color: var(--blue-text); }\n.cdsmp .reg-form .choices { display: grid; gap: 10px; }\n.cdsmp .reg-form .choice { display: flex; align-items: center; gap: 12px; padding: 13px 16px; margin: 0; border: 1.5px solid #8a9bb0; border-radius: 12px; cursor: pointer; font-weight: 600; font-size: 17px; color: var(--ink); line-height: 1.45; }\n.cdsmp .reg-form .choice:hover { border-color: var(--blue); }\n.cdsmp .reg-form .choice:has(input:checked) { border-color: var(--blue); background: var(--blue-soft); }\n.cdsmp .reg-form .choice input, .cdsmp .reg-form .consent input { width: 20px; height: 20px; margin: 0; accent-color: var(--coral); flex-shrink: 0; }\n.cdsmp .reg-form .consent { display: flex; gap: 12px; align-items: flex-start; font-size: 17px; color: var(--muted); cursor: pointer; margin: 0; font-weight: 400; }\n.cdsmp .reg-form .consent input { margin-top: 3px; }\n.cdsmp .reg-form .form-note { margin: 0; font-size: 17px; color: var(--muted); }\n.cdsmp .reg-form .hp { position: absolute; left: -9999px; }\n.cdsmp .reg-form .form-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; }\n.cdsmp .reg-form .btn { display: inline-flex; align-items: center; justify-content: center; font: 700 18px/1 var(--sans); padding: 18px 32px; border-radius: 999px; border: 2px solid transparent; cursor: pointer;\n  background: var(--coral-btn); color: #fff; box-shadow: 0 6px 18px rgba(193,50,56,.28); text-transform: none; letter-spacing: normal; }\n.cdsmp .reg-form .btn:hover { background: var(--coral-btn-hover); color: #fff; }\n.cdsmp .reg-form .btn:disabled { opacity: .6; cursor: default; }\n.cdsmp .reg-form :is(input, select)[aria-invalid=\"true\"], .cdsmp .reg-form fieldset.has-error .choice, .cdsmp .reg-form .consent.has-error input { border-color: #b3261e !important; box-shadow: 0 0 0 3px rgba(179,38,30,.15); }\n.cdsmp .reg-form .consent.has-error { color: #b3261e; }\n.cdsmp .reg-form .field-error { display: flex; gap: 6px; align-items: flex-start; margin: 8px 0 0; color: #b3261e; font-weight: 700; font-size: 17px; line-height: 1.4; }\n.cdsmp .reg-form .field-error::before { content: \"!\"; display: inline-grid; place-items: center; flex-shrink: 0; width: 20px; height: 20px; margin-top: 1px; border-radius: 50%; background: #b3261e; color: #fff; font-size: 13px; }\n.cdsmp .reg-form .reg-msg { font-weight: 700; font-size: 17px; }\n.cdsmp .reg-form .reg-msg.ok { color: #17733f; }\n.cdsmp .reg-form .reg-msg.err { color: #b3261e; }\n.cdsmp .reg-success { grid-column: 1 / -1; text-align: center; padding: 40px 10px; }\n.cdsmp .reg-success .check { display: inline-grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: #dff3e7; margin-bottom: 18px; color: #17733f; font-size: 30px; font-weight: 800; }\n.cdsmp .reg-success .check::before { content: \"\\2713\"; }\n.cdsmp .reg-success h3 { font-family: var(--serif); font-size: 30px; color: var(--navy); margin: 0 0 8px; }\n.cdsmp .reg-success p { color: var(--muted); margin: 0; }\n/* Tablet */\n@media (max-width: 1024px) {\n  .cdsmp .elementor-container { flex-wrap: wrap; }\n  .cdsmp .cdsmp-hero-copy, .cdsmp .cdsmp-elig-text, .cdsmp .cdsmp-register-intro { padding-right: 0; }\n  .cdsmp .cdsmp-hero-side { margin-top: 48px; max-width: 560px; }\n  .cdsmp .cdsmp-elig-card, .cdsmp .cdsmp-register-form { margin-top: 40px; }\n}\n/* Phone */\n@media (max-width: 767px) {\n  .cdsmp .elementor-container { padding: 0 20px; }\n  .cdsmp.cdsmp-section, .cdsmp.cdsmp-register { padding: 72px 0; }\n  .cdsmp.cdsmp-hero { padding: 48px 0 64px; }\n  .cdsmp .cdsmp-hero-q .elementor-heading-title { font-size: 19px; }\n  .cdsmp .cdsmp-chips .elementor-icon-list-text { font-size: 16px; }\n  .cdsmp .cdsmp-chips .elementor-icon-list-item { padding: 6px 12px; }\n  .cdsmp .cdsmp-photo { margin-left: 0; }\n  .cdsmp .cdsmp-photo img { height: 360px; }\n  .cdsmp .cdsmp-gift { width: 126px !important; height: 126px; right: 0; top: 280px; padding: 14px; }\n  .cdsmp .cdsmp-gift strong { font-size: 32px; }\n  .cdsmp .cdsmp-gift p { font-size: 12.5px; }\n  .cdsmp .cdsmp-next .elementor-heading-title { padding-right: 100px; }\n  .cdsmp.cdsmp-stats .elementor-container { padding: 0; }\n  .cdsmp .cdsmp-stat { width: 50% !important; }\n  .cdsmp .cdsmp-stat:nth-child(3) { border-left: 0; }\n  .cdsmp .cdsmp-stat:nth-child(n+3) { border-top: 1px solid rgba(255,255,255,.12); }\n  .cdsmp .cdsmp-steps .elementor-container, .cdsmp .cdsmp-cards .elementor-container, .cdsmp .cdsmp-benefits .elementor-container { gap: 18px; }\n  .cdsmp .cdsmp-notify-box > .elementor-container { padding: 22px; }\n  .cdsmp .cdsmp-notify-action .elementor-widget-wrap { justify-content: flex-start; }\n  .cdsmp .reg-form { grid-template-columns: 1fr; padding: 26px 20px; }\n  .cdsmp .elementor-widget-wrap .cdsmp-kicker-hero .elementor-heading-title { font-size: 14px; letter-spacing: .1em; }\n}\n</style>",
+        "_css_classes": "cdsmp-style"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "56e9725",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Free 6-week health program",
+        "header_size": "p",
+        "_css_classes": "cdsmp-kicker-hero"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "721906c",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Take charge of your health.",
+        "header_size": "h1",
+        "_css_classes": "cdsmp-h1"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "7e8441d",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Are you or someone you care for living with a chronic condition?",
+        "header_size": "p",
+        "_css_classes": "cdsmp-hero-q"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "1ca17e0",
+       "elType": "widget",
+       "widgetType": "icon-list",
+       "settings": {
+        "icon_list": [
+         {
+          "text": "Asthma",
+          "_id": "2096741",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          }
+         },
+         {
+          "text": "Arthritis",
+          "_id": "cab7d7a",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          }
+         },
+         {
+          "text": "Depression",
+          "_id": "87cd9dd",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          }
+         },
+         {
+          "text": "Diabetes",
+          "_id": "7ed8998",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          }
+         },
+         {
+          "text": "High blood pressure",
+          "_id": "1f95346",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          }
+         },
+         {
+          "text": "Obesity",
+          "_id": "f79d4d9",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          }
+         },
+         {
+          "text": "Other chronic conditions",
+          "_id": "dc00898",
+          "selected_icon": {
+           "value": "",
+           "library": ""
+          }
+         }
+        ],
+        "view": "inline",
+        "_css_classes": "cdsmp-chips"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "adffa35",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Join our free workshop to learn how to manage symptoms, improve your well-being, and build healthier habits.</p>",
+        "_css_classes": "cdsmp-lead"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "57b3a59",
+       "elType": "widget",
+       "widgetType": "icon-list",
+       "settings": {
+        "icon_list": [
+         {
+          "text": "Evidence-based program developed at Stanford University",
+          "_id": "08dfa5a",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          }
+         },
+         {
+          "text": "Caregivers are welcome to participate",
+          "_id": "5d5c1ae",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          }
+         }
+        ],
+        "_css_classes": "cdsmp-checks"
+       },
+       "elements": [],
+       "isInner": false
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "10b2d75",
+     "elType": "column",
+     "settings": {
+      "_column_size": 42,
+      "_inline_size": 42,
+      "_inline_size_tablet": 100,
+      "css_classes": "cdsmp-hero-side"
+     },
+     "elements": [
+      {
+       "id": "aaf437f",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://yekaterina-taylor.github.io/cdsmp/hero-walk.jpg",
+         "id": "",
+         "alt": "Two smiling older adults walking together outdoors",
+         "source": "library"
+        },
+        "image_size": "full",
+        "_css_classes": "cdsmp-photo"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "7f7d506",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "In-person and Zoom classes available",
+        "header_size": "p",
+        "_css_classes": "cdsmp-next"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "3941044",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p><strong>$20</strong> gift card when you complete the program</p>",
+        "_css_classes": "cdsmp-gift"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "bb7969e",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Find a free class",
+        "link": {
+         "url": "#classes",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "align": "justify",
+        "_css_classes": "cdsmp-btn cdsmp-full cdsmp-cta1"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "6a240b8",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Call (203) 361-6642",
+        "link": {
+         "url": "tel:+12033616642",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "align": "justify",
+        "selected_icon": {
+         "value": "fas fa-phone-alt",
+         "library": "fa-solid"
+        },
+        "icon_align": "left",
+        "_css_classes": "cdsmp-btn cdsmp-full cdsmp-ghost"
+       },
+       "elements": [],
+       "isInner": false
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "ad8ab33",
+   "elType": "section",
+   "settings": {
+    "gap": "no",
+    "css_classes": "cdsmp cdsmp-stats",
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "stretch_section": "section-stretched"
+   },
+   "elements": [
+    {
+     "id": "159d7b8",
+     "elType": "column",
+     "settings": {
+      "_column_size": 25,
+      "_inline_size": 25,
+      "css_classes": "cdsmp-stat"
+     },
+     "elements": [
+      {
+       "id": "3e3720b",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "6",
+        "header_size": "p",
+        "_css_classes": "cdsmp-stat-num"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "b8647c7",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "weekly sessions",
+        "header_size": "p",
+        "_css_classes": "cdsmp-stat-label"
+       },
+       "elements": [],
+       "isInner": false
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "8b144db",
+     "elType": "column",
+     "settings": {
+      "_column_size": 25,
+      "_inline_size": 25,
+      "css_classes": "cdsmp-stat"
+     },
+     "elements": [
+      {
+       "id": "f1eb723",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "2½ hrs",
+        "header_size": "p",
+        "_css_classes": "cdsmp-stat-num"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "ae1e362",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "per session",
+        "header_size": "p",
+        "_css_classes": "cdsmp-stat-label"
+       },
+       "elements": [],
+       "isInner": false
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "c3bd7db",
+     "elType": "column",
+     "settings": {
+      "_column_size": 25,
+      "_inline_size": 25,
+      "css_classes": "cdsmp-stat"
+     },
+     "elements": [
+      {
+       "id": "537217d",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "$0",
+        "header_size": "p",
+        "_css_classes": "cdsmp-stat-num"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "43a4067",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "cost to join",
+        "header_size": "p",
+        "_css_classes": "cdsmp-stat-label"
+       },
+       "elements": [],
+       "isInner": false
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "8537304",
+     "elType": "column",
+     "settings": {
+      "_column_size": 25,
+      "_inline_size": 25,
+      "css_classes": "cdsmp-stat"
+     },
+     "elements": [
+      {
+       "id": "02a594d",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "$20",
+        "header_size": "p",
+        "_css_classes": "cdsmp-stat-num"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "6650b92",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>gift card for eligible graduates<a class=\"footnote-link\" href=\"#faq\">*</a></p>",
+        "_css_classes": "cdsmp-stat-label"
+       },
+       "elements": [],
+       "isInner": false
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "a57bc40",
+   "elType": "section",
+   "settings": {
+    "gap": "no",
+    "css_classes": "cdsmp cdsmp-section",
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "_element_id": "program"
+   },
+   "elements": [
+    {
+     "id": "5349c93",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "a90fdd9",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "How it works",
+        "header_size": "p",
+        "_css_classes": "cdsmp-kicker"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "37a7053",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Learn practical skills in a fun, supportive environment",
+        "header_size": "h2",
+        "_css_classes": "cdsmp-h2"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "e591c57",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>The Chronic Disease Self-Management Program is an evidence-based, group-based workshop. Each week you'll learn and practice skills for everyday life with a health condition, alongside others going through the same thing. This program will help you manage your symptoms, improve your quality of life, and reduce healthcare costs.</p>",
+        "_css_classes": "cdsmp-sub"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "eda802d",
+       "elType": "section",
+       "settings": {
+        "gap": "no",
+        "css_classes": "cdsmp-steps"
+       },
+       "elements": [
+        {
+         "id": "5504441",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": null,
+          "css_classes": "cdsmp-step"
+         },
+         "elements": [
+          {
+           "id": "0a2e45c",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "1",
+            "header_size": "p",
+            "_css_classes": "cdsmp-step-num"
+           },
+           "elements": [],
+           "isInner": false
+          },
+          {
+           "id": "f449b6a",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Choose a class",
+            "header_size": "h3",
+            "_css_classes": "cdsmp-h3"
+           },
+           "elements": [],
+           "isInner": false
+          },
+          {
+           "id": "e8fdb54",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Pick a day and time that fits your schedule, online on Zoom or in person.</p>",
+            "_css_classes": "cdsmp-muted"
+           },
+           "elements": [],
+           "isInner": false
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "9e0dbf5",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": null,
+          "css_classes": "cdsmp-step"
+         },
+         "elements": [
+          {
+           "id": "6c9e950",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "2",
+            "header_size": "p",
+            "_css_classes": "cdsmp-step-num"
+           },
+           "elements": [],
+           "isInner": false
+          },
+          {
+           "id": "968c6d5",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Meet once a week",
+            "header_size": "h3",
+            "_css_classes": "cdsmp-h3"
+           },
+           "elements": [],
+           "isInner": false
+          },
+          {
+           "id": "93d6680",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Join a small group for six weekly sessions led by trained facilitators.</p>",
+            "_css_classes": "cdsmp-muted"
+           },
+           "elements": [],
+           "isInner": false
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "491ff62",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": null,
+          "css_classes": "cdsmp-step"
+         },
+         "elements": [
+          {
+           "id": "565609e",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "3",
+            "header_size": "p",
+            "_css_classes": "cdsmp-step-num"
+           },
+           "elements": [],
+           "isInner": false
+          },
+          {
+           "id": "e1a94dc",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Build your own plan",
+            "header_size": "h3",
+            "_css_classes": "cdsmp-h3"
+           },
+           "elements": [],
+           "isInner": false
+          },
+          {
+           "id": "18d93d2",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Set small, realistic goals each week and leave with skills you can keep using.</p>",
+            "_css_classes": "cdsmp-muted"
+           },
+           "elements": [],
+           "isInner": false
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "f1754ed",
+   "elType": "section",
+   "settings": {
+    "gap": "no",
+    "css_classes": "cdsmp cdsmp-section cdsmp-tint",
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "stretch_section": "section-stretched",
+    "_element_id": "eligibility"
+   },
+   "elements": [
+    {
+     "id": "7318a37",
+     "elType": "column",
+     "settings": {
+      "_column_size": 50,
+      "_inline_size": null,
+      "_inline_size_tablet": 100,
+      "css_classes": "cdsmp-elig-text"
+     },
+     "elements": [
+      {
+       "id": "e266d47",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Who can join",
+        "header_size": "p",
+        "_css_classes": "cdsmp-kicker"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "da6e803",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Is this program right for you?",
+        "header_size": "h2",
+        "_css_classes": "cdsmp-h2"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "9d074a8",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>The program is open to Connecticut residents living with one or more chronic physical or mental health conditions, such as diabetes, hypertension, depression, arthritis or asthma. It's free for adults 60 and older, and for adults under 60 living with a disability. Caregivers of people in these groups are welcome to join too.</p>",
+        "_css_classes": "cdsmp-sub"
+       },
+       "elements": [],
+       "isInner": false
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "031505f",
+     "elType": "column",
+     "settings": {
+      "_column_size": 50,
+      "_inline_size": null,
+      "_inline_size_tablet": 100,
+      "css_classes": "cdsmp-elig-card"
+     },
+     "elements": [
+      {
+       "id": "482dec2",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "You're eligible if you live in Connecticut and are:",
+        "header_size": "p",
+        "_css_classes": "cdsmp-elig-title"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "cfddf95",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-user",
+         "library": "fa-solid"
+        },
+        "title_text": "60 years of age or older,<br>living&nbsp;with",
+        "description_text": "any chronic physical or mental health condition",
+        "position": "left",
+        "title_size": "h3",
+        "_css_classes": "cdsmp-elig cdsmp-elig-60"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "7fd6658",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "or",
+        "header_size": "p",
+        "_css_classes": "cdsmp-or"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "7f59646",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-wheelchair",
+         "library": "fa-solid"
+        },
+        "title_text": "Under 60 and living with a disability,<br>living&nbsp;with",
+        "description_text": "any chronic physical or mental health condition",
+        "position": "left",
+        "title_size": "h3",
+        "_css_classes": "cdsmp-elig"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "004babe",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "or",
+        "header_size": "p",
+        "_css_classes": "cdsmp-or"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "4ef5401",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-heart",
+         "library": "fa-solid"
+        },
+        "title_text": "A caregiver for someone who qualifies",
+        "description_text": "an adult 60 or older with a chronic condition, or an adult under 60 with a disability and a chronic condition",
+        "position": "left",
+        "title_size": "h3",
+        "_css_classes": "cdsmp-elig"
+       },
+       "elements": [],
+       "isInner": false
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "38a4bec",
+   "elType": "section",
+   "settings": {
+    "gap": "no",
+    "css_classes": "cdsmp cdsmp-section",
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "_element_id": "classes"
+   },
+   "elements": [
+    {
+     "id": "0f2c80a",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "793e7c6",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Upcoming classes",
+        "header_size": "p",
+        "_css_classes": "cdsmp-kicker"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "25e2842",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Find a class that best suits your availability",
+        "header_size": "h2",
+        "_css_classes": "cdsmp-h2"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "c103261",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Each class meets once a week for six weeks. Pre-register to save your spot.</p>",
+        "_css_classes": "cdsmp-sub"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "ecf72f7",
+       "elType": "widget",
+       "widgetType": "icon-list",
+       "settings": {
+        "icon_list": [
+         {
+          "text": "<span>Spots are filling up fast. If you are one of the first 200 people to join, you will receive the $20 gift card upon completion.</span>",
+          "_id": "ae5f014",
+          "selected_icon": {
+           "value": "fas fa-gift",
+           "library": "fa-solid"
+          }
+         }
+        ],
+        "_css_classes": "cdsmp-incentive"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "5a6187a",
+       "elType": "section",
+       "settings": {
+        "gap": "no",
+        "css_classes": "cdsmp-cards"
+       },
+       "elements": [
+        {
+         "id": "d9ccaf7",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": null,
+          "css_classes": "cdsmp-card cdsmp-class"
+         },
+         "elements": [
+          {
+           "id": "9210a31",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Zoom",
+            "header_size": "p",
+            "_css_classes": "cdsmp-tag"
+           },
+           "elements": [],
+           "isInner": false
+          },
+          {
+           "id": "6bc5256",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Statewide Online Class (Zoom)",
+            "header_size": "h3",
+            "_css_classes": "cdsmp-class-name"
+           },
+           "elements": [],
+           "isInner": false
+          },
+          {
+           "id": "e0d1984",
+           "elType": "widget",
+           "widgetType": "icon-list",
+           "settings": {
+            "icon_list": [
+             {
+              "text": "Starts Monday, January 11, 2027",
+              "_id": "ec2aa0e",
+              "selected_icon": {
+               "value": "far fa-calendar-alt",
+               "library": "fa-solid"
+              }
+             },
+             {
+              "text": "4:00 pm – 6:30 pm",
+              "_id": "ee498d5",
+              "selected_icon": {
+               "value": "far fa-clock",
+               "library": "fa-solid"
+              }
+             },
+             {
+              "text": "6 weeks, once a week",
+              "_id": "22e9a7d",
+              "selected_icon": {
+               "value": "fas fa-redo-alt",
+               "library": "fa-solid"
+              }
+             },
+             {
+              "text": "Online on Zoom",
+              "_id": "5ae7148",
+              "selected_icon": {
+               "value": "fas fa-video",
+               "library": "fa-solid"
+              }
+             },
+             {
+              "text": "Taught in English",
+              "_id": "55789c0",
+              "selected_icon": {
+               "value": "fas fa-globe",
+               "library": "fa-solid"
+              }
+             }
+            ],
+            "_css_classes": "cdsmp-class-details"
+           },
+           "elements": [],
+           "isInner": false
+          },
+          {
+           "id": "6628c46",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Open to the public.</p>",
+            "_css_classes": "cdsmp-class-note"
+           },
+           "elements": [],
+           "isInner": false
+          },
+          {
+           "id": "67ccb78",
+           "elType": "widget",
+           "widgetType": "button",
+           "settings": {
+            "text": "Pre-register",
+            "link": {
+             "url": "#register",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "justify",
+            "_css_classes": "cdsmp-btn cdsmp-full cdsmp-prereg"
+           },
+           "elements": [],
+           "isInner": false
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "8261ee7",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": null,
+          "css_classes": "cdsmp-card cdsmp-class"
+         },
+         "elements": [
+          {
+           "id": "90a88cc",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "In person",
+            "header_size": "p",
+            "_css_classes": "cdsmp-tag"
+           },
+           "elements": [],
+           "isInner": false
+          },
+          {
+           "id": "c4ef488",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Stern Village (residents only)",
+            "header_size": "h3",
+            "_css_classes": "cdsmp-class-name"
+           },
+           "elements": [],
+           "isInner": false
+          },
+          {
+           "id": "93fef2d",
+           "elType": "widget",
+           "widgetType": "icon-list",
+           "settings": {
+            "icon_list": [
+             {
+              "text": "Starts Tuesday, January 12, 2027",
+              "_id": "ed4356d",
+              "selected_icon": {
+               "value": "far fa-calendar-alt",
+               "library": "fa-solid"
+              }
+             },
+             {
+              "text": "9:30 am – 12:00 pm",
+              "_id": "f02626c",
+              "selected_icon": {
+               "value": "far fa-clock",
+               "library": "fa-solid"
+              }
+             },
+             {
+              "text": "6 weeks, once a week",
+              "_id": "0e79abd",
+              "selected_icon": {
+               "value": "fas fa-redo-alt",
+               "library": "fa-solid"
+              }
+             },
+             {
+              "text": "200 Hedgehog Circle, Trumbull, CT 06611",
+              "_id": "5ed7da8",
+              "selected_icon": {
+               "value": "fas fa-map-marker-alt",
+               "library": "fa-solid"
+              }
+             },
+             {
+              "text": "Taught in English",
+              "_id": "7e927c2",
+              "selected_icon": {
+               "value": "fas fa-globe",
+               "library": "fa-solid"
+              }
+             }
+            ],
+            "_css_classes": "cdsmp-class-details"
+           },
+           "elements": [],
+           "isInner": false
+          },
+          {
+           "id": "ab752a0",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>This class is open to Stern Village residents only.</p>",
+            "_css_classes": "cdsmp-class-note"
+           },
+           "elements": [],
+           "isInner": false
+          },
+          {
+           "id": "d7ac71f",
+           "elType": "widget",
+           "widgetType": "button",
+           "settings": {
+            "text": "Pre-register",
+            "link": {
+             "url": "#register",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "justify",
+            "_css_classes": "cdsmp-btn cdsmp-full cdsmp-prereg"
+           },
+           "elements": [],
+           "isInner": false
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "a5b6b3d",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": null,
+          "css_classes": "cdsmp-card cdsmp-class"
+         },
+         "elements": [
+          {
+           "id": "958196f",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "In person",
+            "header_size": "p",
+            "_css_classes": "cdsmp-tag"
+           },
+           "elements": [],
+           "isInner": false
+          },
+          {
+           "id": "5c7b5b8",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Plainfield Senior Center",
+            "header_size": "h3",
+            "_css_classes": "cdsmp-class-name"
+           },
+           "elements": [],
+           "isInner": false
+          },
+          {
+           "id": "5a19750",
+           "elType": "widget",
+           "widgetType": "icon-list",
+           "settings": {
+            "icon_list": [
+             {
+              "text": "Starts Thursday, January 14, 2027",
+              "_id": "a086462",
+              "selected_icon": {
+               "value": "far fa-calendar-alt",
+               "library": "fa-solid"
+              }
+             },
+             {
+              "text": "1:00 pm – 3:30 pm",
+              "_id": "4dd6b54",
+              "selected_icon": {
+               "value": "far fa-clock",
+               "library": "fa-solid"
+              }
+             },
+             {
+              "text": "6 weeks, once a week",
+              "_id": "ccf3c74",
+              "selected_icon": {
+               "value": "fas fa-redo-alt",
+               "library": "fa-solid"
+              }
+             },
+             {
+              "text": "482 Norwich Road, Plainfield, CT 06374",
+              "_id": "3f4f0f6",
+              "selected_icon": {
+               "value": "fas fa-map-marker-alt",
+               "library": "fa-solid"
+              }
+             },
+             {
+              "text": "Taught in English",
+              "_id": "6150fa7",
+              "selected_icon": {
+               "value": "fas fa-globe",
+               "library": "fa-solid"
+              }
+             }
+            ],
+            "_css_classes": "cdsmp-class-details"
+           },
+           "elements": [],
+           "isInner": false
+          },
+          {
+           "id": "bd590a5",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>Open to the public.</p>",
+            "_css_classes": "cdsmp-class-note"
+           },
+           "elements": [],
+           "isInner": false
+          },
+          {
+           "id": "773fff2",
+           "elType": "widget",
+           "widgetType": "button",
+           "settings": {
+            "text": "Pre-register",
+            "link": {
+             "url": "#register",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "justify",
+            "_css_classes": "cdsmp-btn cdsmp-full cdsmp-prereg"
+           },
+           "elements": [],
+           "isInner": false
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "ad25246",
+       "elType": "section",
+       "settings": {
+        "gap": "no",
+        "css_classes": "cdsmp-notify-box"
+       },
+       "elements": [
+        {
+         "id": "0d3024f",
+         "elType": "column",
+         "settings": {
+          "_column_size": 66,
+          "_inline_size": 66,
+          "css_classes": "cdsmp-notify-copy"
+         },
+         "elements": [
+          {
+           "id": "0780165",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "Don't see a class that works for you?",
+            "header_size": "h3",
+            "_css_classes": "cdsmp-notify-title"
+           },
+           "elements": [],
+           "isInner": false
+          },
+          {
+           "id": "885e20c",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>New workshops are added regularly throughout Connecticut. Sign up to be notified about upcoming classes in your community.</p>",
+            "_css_classes": "cdsmp-notify-text"
+           },
+           "elements": [],
+           "isInner": false
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "7437817",
+         "elType": "column",
+         "settings": {
+          "_column_size": 34,
+          "_inline_size": 34,
+          "css_classes": "cdsmp-notify-action"
+         },
+         "elements": [
+          {
+           "id": "75e1554",
+           "elType": "widget",
+           "widgetType": "button",
+           "settings": {
+            "text": "Notify me about new classes",
+            "link": {
+             "url": "#register",
+             "is_external": "",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "align": "left",
+            "_css_classes": "cdsmp-btn cdsmp-notify"
+           },
+           "elements": [],
+           "isInner": false
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "1695957",
+   "elType": "section",
+   "settings": {
+    "gap": "no",
+    "css_classes": "cdsmp cdsmp-section cdsmp-tint",
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "stretch_section": "section-stretched",
+    "_element_id": "benefits"
+   },
+   "elements": [
+    {
+     "id": "e9484c8",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "b85e2c6",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "What you'll gain",
+        "header_size": "p",
+        "_css_classes": "cdsmp-kicker"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "c05fa01",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Feel better every day.",
+        "header_size": "h2",
+        "_css_classes": "cdsmp-h2 cdsmp-head-gap"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "e1b988e",
+       "elType": "section",
+       "settings": {
+        "gap": "no",
+        "css_classes": "cdsmp-benefits"
+       },
+       "elements": [
+        {
+         "id": "724b6c6",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "238bb92",
+           "elType": "widget",
+           "widgetType": "icon-box",
+           "settings": {
+            "selected_icon": {
+             "value": "fas fa-bolt",
+             "library": "fa-solid"
+            },
+            "title_text": "Have more energy",
+            "description_text": "Learn ways to manage fatigue.",
+            "position": "left",
+            "title_size": "h3",
+            "_css_classes": "cdsmp-benefit"
+           },
+           "elements": [],
+           "isInner": false
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "756f00c",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "df9b746",
+           "elType": "widget",
+           "widgetType": "icon-box",
+           "settings": {
+            "selected_icon": {
+             "value": "fas fa-moon",
+             "library": "fa-solid"
+            },
+            "title_text": "Sleep better",
+            "description_text": "Develop healthier sleep habits.",
+            "position": "left",
+            "title_size": "h3",
+            "_css_classes": "cdsmp-benefit"
+           },
+           "elements": [],
+           "isInner": false
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "3422243",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "38f85d6",
+           "elType": "widget",
+           "widgetType": "icon-box",
+           "settings": {
+            "selected_icon": {
+             "value": "fas fa-heartbeat",
+             "library": "fa-solid"
+            },
+            "title_text": "Manage your symptoms",
+            "description_text": "Learn strategies for managing pain and discomfort.",
+            "position": "left",
+            "title_size": "h3",
+            "_css_classes": "cdsmp-benefit"
+           },
+           "elements": [],
+           "isInner": false
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "218ff4c",
+       "elType": "section",
+       "settings": {
+        "gap": "no",
+        "css_classes": "cdsmp-benefits"
+       },
+       "elements": [
+        {
+         "id": "fef939e",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "4d361e5",
+           "elType": "widget",
+           "widgetType": "icon-box",
+           "settings": {
+            "selected_icon": {
+             "value": "far fa-smile",
+             "library": "fa-solid"
+            },
+            "title_text": "Feel more positive",
+            "description_text": "Better manage stress and difficult emotions.",
+            "position": "left",
+            "title_size": "h3",
+            "_css_classes": "cdsmp-benefit"
+           },
+           "elements": [],
+           "isInner": false
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "83f91bf",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "4e0cfb9",
+           "elType": "widget",
+           "widgetType": "icon-box",
+           "settings": {
+            "selected_icon": {
+             "value": "fas fa-walking",
+             "library": "fa-solid"
+            },
+            "title_text": "Stay active",
+            "description_text": "Build confidence in being physically active.",
+            "position": "left",
+            "title_size": "h3",
+            "_css_classes": "cdsmp-benefit"
+           },
+           "elements": [],
+           "isInner": false
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "d95598a",
+         "elType": "column",
+         "settings": {
+          "_column_size": 33,
+          "_inline_size": null
+         },
+         "elements": [
+          {
+           "id": "ccd5489",
+           "elType": "widget",
+           "widgetType": "icon-box",
+           "settings": {
+            "selected_icon": {
+             "value": "fas fa-users",
+             "library": "fa-solid"
+            },
+            "title_text": "Feel supported",
+            "description_text": "Connect with others facing similar challenges.",
+            "position": "left",
+            "title_size": "h3",
+            "_css_classes": "cdsmp-benefit"
+           },
+           "elements": [],
+           "isInner": false
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "02b7466",
+   "elType": "section",
+   "settings": {
+    "gap": "no",
+    "css_classes": "cdsmp cdsmp-section",
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 860,
+     "sizes": []
+    },
+    "_element_id": "faq"
+   },
+   "elements": [
+    {
+     "id": "128ed89",
+     "elType": "column",
+     "settings": {
+      "_column_size": 100,
+      "_inline_size": null
+     },
+     "elements": [
+      {
+       "id": "34a177b",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Questions",
+        "header_size": "p",
+        "_css_classes": "cdsmp-kicker"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "26e029f",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Frequently asked questions",
+        "header_size": "h2",
+        "_css_classes": "cdsmp-h2 cdsmp-head-gap"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "cbb375d",
+       "elType": "widget",
+       "widgetType": "toggle",
+       "settings": {
+        "tabs": [
+         {
+          "tab_title": "Who is Monitor My Health?",
+          "tab_content": "<p>Monitor My Health, Inc. is a CDC-recognized 501(c)(3) nonprofit health promotion organization based in Connecticut. We provide evidence-based health programs for individuals and families across the state.</p>",
+          "_id": "b0c77f7"
+         },
+         {
+          "tab_title": "What topics are taught?",
+          "tab_content": "<p>Topics include:</p>\n<ul class=\"faq-list\">\n<li>Appropriate exercise to maintain and improve strength and endurance</li>\n<li>Preventing falls</li>\n<li>Healthy eating</li>\n<li>Better breathing techniques</li>\n<li>Using medications appropriately</li>\n<li>Working more effectively with health care providers</li>\n<li>Communicating with friends and family</li>\n<li>Communicating with yourself (positive self-talk)</li>\n<li>Communicating with the health care system</li>\n<li>Action planning, problem solving and decision making</li>\n</ul>",
+          "_id": "ff45995"
+         },
+         {
+          "tab_title": "Who leads the classes?",
+          "tab_content": "<p>Sessions are led by two trained facilitators using the Self-Management Resource Center's evidence-based curriculum.</p>",
+          "_id": "fb310d2"
+         },
+         {
+          "tab_title": "What is the evidence behind this program?",
+          "tab_content": "<p>The program was developed at Stanford University in California and studied with 1,000 participants who were followed for three years. Compared with people who did not take part, participants had significant improvements in pain, fatigue, shortness of breath and depression. They also became more confident and better at managing their health day to day, and needed fewer visits to the doctor, the emergency room and the hospital.</p>",
+          "_id": "d47e818"
+         },
+         {
+          "tab_title": "Does the program replace my current treatment or other programs?",
+          "tab_content": "<p>No. The program works alongside your current care and does not change your treatment. For any medical questions, we'll refer you to your doctor or other members of your health care team.</p>",
+          "_id": "0b9e295"
+         },
+         {
+          "tab_title": "How much time does it take?",
+          "tab_content": "<p>Classes meet once a week for six weeks. Each session is about two and a half hours.</p>",
+          "_id": "7349029"
+         },
+         {
+          "tab_title": "What do I need for a Zoom class?",
+          "tab_content": "<p>A computer, tablet or smartphone with an internet connection. If you're new to Zoom, give us a call at (203) 361-6642 and we'll talk through your options.</p>",
+          "_id": "e183a7f"
+         },
+         {
+          "tab_title": "Does it cost anything?",
+          "tab_content": "<p>No. The program is completely free, thanks to a grant from the U.S. Department of Health and Human Services (HHS).</p>",
+          "_id": "d6bca46"
+         },
+         {
+          "tab_title": "Who can get the $20 gift card?*",
+          "tab_content": "<p>You can receive a $20 gift card if you attend at least 5 of the 6 weekly sessions. Gift cards are limited to the first 200 eligible participants who complete the program.</p>",
+          "_id": "2786b39"
+         },
+         {
+          "tab_title": "What happens after I pre-register?",
+          "tab_content": "<p>Your spot is saved. Mark the start date on your calendar and plan to join us on the first day of class.</p>",
+          "_id": "9ba7ff0"
+         }
+        ],
+        "selected_icon": {
+         "value": "fas fa-chevron-down",
+         "library": "fa-solid"
+        },
+        "selected_active_icon": {
+         "value": "fas fa-chevron-up",
+         "library": "fa-solid"
+        },
+        "icon_align": "right",
+        "_css_classes": "cdsmp-faq"
+       },
+       "elements": [],
+       "isInner": false
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "fcf1ef7",
+   "elType": "section",
+   "settings": {
+    "gap": "no",
+    "css_classes": "cdsmp cdsmp-register",
+    "layout": "boxed",
+    "content_width": {
+     "unit": "px",
+     "size": 1180,
+     "sizes": []
+    },
+    "stretch_section": "section-stretched",
+    "_element_id": "register"
+   },
+   "elements": [
+    {
+     "id": "ec30a7f",
+     "elType": "column",
+     "settings": {
+      "_column_size": 40,
+      "_inline_size": 40,
+      "_inline_size_tablet": 100,
+      "css_classes": "cdsmp-register-intro"
+     },
+     "elements": [
+      {
+       "id": "5e08dfc",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Pre-register",
+        "header_size": "p",
+        "_css_classes": "cdsmp-kicker cdsmp-kicker-gold"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "1dff45e",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Save your spot",
+        "header_size": "h2",
+        "_css_classes": "cdsmp-h2 cdsmp-h2-light"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "a2b2e7f",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Fill out this short form to reserve your spot.</p>",
+        "_css_classes": "cdsmp-register-sub"
+       },
+       "elements": [],
+       "isInner": false
+      },
+      {
+       "id": "2e0e738",
+       "elType": "widget",
+       "widgetType": "icon-list",
+       "settings": {
+        "icon_list": [
+         {
+          "text": "(203) 361-6642",
+          "_id": "452ef8c",
+          "selected_icon": {
+           "value": "fas fa-phone-alt",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": "tel:+12033616642",
+           "is_external": "",
+           "nofollow": ""
+          }
+         },
+         {
+          "text": "cdsmp@monitormyhealth.org",
+          "_id": "64ac570",
+          "selected_icon": {
+           "value": "fas fa-envelope",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": "mailto:cdsmp@monitormyhealth.org",
+           "is_external": "",
+           "nofollow": ""
+          }
+         }
+        ],
+        "_css_classes": "cdsmp-contact"
+       },
+       "elements": [],
+       "isInner": false
+      }
+     ],
+     "isInner": false
+    },
+    {
+     "id": "13e58bb",
+     "elType": "column",
+     "settings": {
+      "_column_size": 60,
+      "_inline_size": 60,
+      "_inline_size_tablet": 100,
+      "css_classes": "cdsmp-register-form"
+     },
+     "elements": [
+      {
+       "id": "86424f1",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<form id=\"regForm\" class=\"reg-form\" novalidate>\n      <p class=\"full form-note\">Fields marked <span class=\"req\">*</span> are required.</p>\n      <div class=\"field full\">\n        <label for=\"classId\">Class <span class=\"req\">*</span></label>\n        <select id=\"classId\" name=\"classId\" required></select>\n      </div>\n      <div class=\"field full\">\n        <label for=\"fullName\">Full name <span class=\"req\">*</span></label>\n        <input id=\"fullName\" name=\"fullName\" required autocomplete=\"name\">\n      </div>\n      <div class=\"field\">\n        <label for=\"email\">Email <span class=\"req\">*</span></label>\n        <input id=\"email\" name=\"email\" type=\"email\" required autocomplete=\"email\">\n      </div>\n      <div class=\"field\">\n        <label for=\"phone\">Phone <span class=\"req\">*</span></label>\n        <input id=\"phone\" name=\"phone\" type=\"tel\" required autocomplete=\"tel\">\n      </div>\n      <fieldset class=\"field full\">\n        <legend>Which of the following describes you? <span class=\"req\">*</span> <span class=\"optional\">(Select all that apply.)</span></legend>\n        <div class=\"choices\">\n          <label class=\"choice\"><input type=\"checkbox\" name=\"eligibility\" value=\"60+ with a chronic condition\"><span>I am 60 or older and living with a chronic health condition.</span></label>\n          <label class=\"choice\"><input type=\"checkbox\" name=\"eligibility\" value=\"Under 60 with a disability and a chronic condition\"><span>I am under 60 and living with both a disability and a chronic health condition.</span></label>\n          <label class=\"choice\"><input type=\"checkbox\" name=\"eligibility\" value=\"Caregiver for someone 60+ with a chronic condition\"><span>I am a caregiver for someone aged 60 or older who is living with a chronic health condition.</span></label>\n          <label class=\"choice\"><input type=\"checkbox\" name=\"eligibility\" value=\"Caregiver for someone under 60 with a disability and a chronic condition\"><span>I am a caregiver for someone under 60 who is living with both a disability and a chronic health condition.</span></label>\n        </div>\n      </fieldset>\n      <div class=\"field full\">\n        <label for=\"contactPref\">Best way to reach you</label>\n        <select id=\"contactPref\" name=\"contactPref\">\n          <option>Phone call</option><option>Text</option><option>Email</option>\n        </select>\n      </div>\n      <label class=\"consent full\" id=\"ctResidentLabel\">\n        <input type=\"checkbox\" name=\"ctResident\" value=\"yes\" required>\n        <span>I live in Connecticut. <span class=\"req\">*</span></span>\n      </label>\n      <label class=\"consent full\" id=\"consentLabel\">\n        <input type=\"checkbox\" name=\"consent\" value=\"yes\" required>\n        <span>I agree to be contacted by Monitor My Health about this program. <span class=\"req\">*</span></span>\n      </label>\n      <input class=\"hp\" name=\"website\" tabindex=\"-1\" autocomplete=\"off\" aria-hidden=\"true\">\n      <input type=\"hidden\" name=\"className\" id=\"className\">\n      <div class=\"full form-actions\">\n        <button type=\"submit\" class=\"btn btn-primary btn-lg\">Submit pre-registration</button>\n        <div class=\"reg-msg\" id=\"regMsg\" role=\"status\" aria-live=\"polite\"></div>\n      </div>\n    </form>\n<script>\n(function () {\n  /* Paste your Google Apps Script web app URL between the quotes (it ends in /exec). */\n  var SCRIPT_URL = 'PASTE_YOUR_WEB_APP_URL_HERE';\n  var form = document.getElementById('regForm');\n  if (!form || form.dataset.ready) return;\n  form.dataset.ready = '1';\n  var select = document.getElementById('classId');\n  var msg = document.getElementById('regMsg');\n  var classNameInput = document.getElementById('className');\n  function esc(s) { return String(s == null ? '' : s).replace(/[&<>\"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '\"': '&quot;', \"'\": '&#39;' }[c]; }); }\n  function slug(s) { return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60); }\n  function focusName() { setTimeout(function () { var n = document.getElementById('fullName'); if (n) n.focus({ preventScroll: true }); }, 600); }\n  /* The class list comes from the class cards on the page: edit a card and the form follows. */\n  var classes = Array.prototype.map.call(document.querySelectorAll('.cdsmp-class'), function (card) {\n    var nameEl = card.querySelector('.cdsmp-class-name .elementor-heading-title') || card.querySelector('h1,h2,h3,h4');\n    var rows = Array.prototype.map.call(card.querySelectorAll('.elementor-icon-list-text'), function (s) { return s.textContent.trim(); });\n    var name = nameEl ? nameEl.textContent.trim() : 'Class';\n    var date = (rows[0] || '').replace(/^Starts\\s+/i, '');\n    var c = { id: slug(name + ' ' + date), name: name, startDate: date, time: rows[1] || '' };\n    Array.prototype.forEach.call(card.querySelectorAll('a[href$=\"#register\"]'), function (a) {\n      a.addEventListener('click', function () { select.value = c.id; focusName(); });\n    });\n    return c;\n  });\n  select.innerHTML = '<option value=\"\">Choose a class\\u2026</option>' +\n    classes.map(function (c) { return '<option value=\"' + esc(c.id) + '\">' + esc(c.name) + (c.startDate ? ' \\u2014 ' + esc(c.startDate) : '') + (c.time ? ', ' + esc(c.time) : '') + '</option>'; }).join('') +\n    '<option value=\"any\">Any class / tell me about future classes</option>';\n  Array.prototype.forEach.call(document.querySelectorAll('.cdsmp-notify a'), function (a) {\n    a.addEventListener('click', function () { select.value = 'any'; focusName(); });\n  });\n  /* The * next to the gift card opens the gift card question in the FAQ. */\n  Array.prototype.forEach.call(document.querySelectorAll('a.footnote-link'), function (a) {\n    a.addEventListener('click', function (e) {\n      var t = Array.prototype.filter.call(document.querySelectorAll('.cdsmp-faq .elementor-tab-title'), function (x) { return /gift card/i.test(x.textContent); })[0];\n      if (!t) return;\n      e.preventDefault();\n      if (!t.classList.contains('elementor-active')) t.click();\n      setTimeout(function () { t.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 50);\n    });\n  });\n  function show(text, ok) { msg.textContent = text; msg.className = 'reg-msg ' + (ok ? 'ok' : 'err'); }\n  function boxFor(key) { return key === 'eligibility' ? form.querySelector('fieldset') : (key === 'consent' || key === 'ctResident') ? document.getElementById(key + 'Label') : null; }\n  function clearError(key) {\n    var err = document.getElementById('err-' + key); if (err) err.remove();\n    var box = boxFor(key); if (box) box.classList.remove('has-error');\n    var el = key === 'eligibility' ? box : form.elements[key];\n    if (el && el.removeAttribute) { el.removeAttribute('aria-invalid'); el.removeAttribute('aria-describedby'); }\n  }\n  function setError(key, text) {\n    clearError(key);\n    var p = document.createElement('p'); p.className = 'field-error'; p.id = 'err-' + key; p.textContent = text;\n    var box = boxFor(key);\n    if (key === 'eligibility') { box.classList.add('has-error'); box.appendChild(p); box.setAttribute('aria-invalid', 'true'); box.setAttribute('aria-describedby', p.id); }\n    else if (box) { box.classList.add('has-error'); box.insertAdjacentElement('afterend', p); form.elements[key].setAttribute('aria-invalid', 'true'); form.elements[key].setAttribute('aria-describedby', p.id); }\n    else { var el = form.elements[key]; el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', p.id); el.parentNode.appendChild(p); }\n  }\n  function focusField(key) {\n    var el = key === 'eligibility' ? form.querySelector('input[name=eligibility]') : form.elements[key];\n    if (el && el.focus) { el.focus(); if (el.scrollIntoView) el.scrollIntoView({ block: 'center' }); }\n  }\n  ['classId', 'fullName', 'email', 'phone', 'ctResident', 'consent'].forEach(function (k) {\n    var el = form.elements[k];\n    if (el) el.addEventListener(el.type === 'checkbox' || el.tagName === 'SELECT' ? 'change' : 'input', function () { clearError(k); });\n  });\n  Array.prototype.forEach.call(form.querySelectorAll('input[name=eligibility]'), function (r) { r.addEventListener('change', function () { clearError('eligibility'); }); });\n  form.addEventListener('submit', function (e) {\n    e.preventDefault();\n    var f = form.elements, problems = [], email = f.email.value.trim();\n    if (!f.classId.value) problems.push(['classId', 'Please choose a class.']);\n    if (!f.fullName.value.trim()) problems.push(['fullName', 'Please enter your name.']);\n    if (!email) problems.push(['email', 'Please enter your email address.']);\n    else if (!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)) problems.push(['email', 'This email address doesn\\u2019t look complete. Please check it.']);\n    if (f.phone.value.replace(/\\D/g, '').length < 10) problems.push(['phone', 'Please enter a 10-digit phone number, for example 203-555-0123.']);\n    if (!form.querySelector('input[name=eligibility]:checked')) problems.push(['eligibility', 'Please choose at least one option that describes you.']);\n    if (!f.ctResident.checked) problems.push(['ctResident', 'This program is for Connecticut residents. Please tick this box to confirm.']);\n    if (!f.consent.checked) problems.push(['consent', 'Please tick this box so we can contact you.']);\n    ['classId', 'fullName', 'phone', 'email', 'eligibility', 'ctResident', 'consent'].forEach(clearError);\n    if (problems.length) {\n      problems.forEach(function (x) { setError(x[0], x[1]); });\n      show(problems.length === 1 ? 'Please fix 1 thing above.' : 'Please fix ' + problems.length + ' things above.', false);\n      focusField(problems[0][0]);\n      return;\n    }\n    var chosen = classes.filter(function (c) { return c.id === f.classId.value; })[0];\n    classNameInput.value = chosen ? chosen.name + ' (' + chosen.startDate + ', ' + chosen.time + ')' : 'Any class';\n    if (!SCRIPT_URL || SCRIPT_URL.indexOf('PASTE_') === 0) { show('Online registration is not connected yet. Please call (203) 361-6642.', false); return; }\n    var btn = form.querySelector('button[type=submit]');\n    btn.disabled = true; btn.textContent = 'Submitting\\u2026'; show('', true);\n    fetch(SCRIPT_URL, { method: 'POST', body: new FormData(form) })\n      .then(function (r) { return r.json(); })\n      .then(function (data) {\n        if (data.ok) {\n          var first = esc(f.fullName.value.trim().split(' ')[0]);\n          form.innerHTML = '<div class=\"reg-success\"><span class=\"check\"></span><h3>Thank you, ' + first + '!</h3><p>You\\u2019re pre-registered. We\\u2019ll be in touch soon to confirm your spot.</p></div>';\n        } else { show(data.error || 'Something went wrong. Please try again.', false); }\n      })\n      .catch(function () { show('Could not submit right now. Please try again, or call (203) 361-6642.', false); })\n      .then(function () { if (document.body.contains(btn)) { btn.disabled = false; btn.textContent = 'Submit pre-registration'; } });\n  });\n})();\n</script>",
+        "_css_classes": "cdsmp-form-widget"
+       },
+       "elements": [],
+       "isInner": false
+      }
+     ],
+     "isInner": false
+    }
+   ],
+   "isInner": false
+  }
+ ]
+}

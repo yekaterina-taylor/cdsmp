@@ -1,0 +1,34 @@
+/* Rough stand-in for Elementor's own front-end CSS and a typical theme, used only by preview.html */
+.elementor *, .elementor *::before, .elementor *::after { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #333; }
+.mock-theme { background: #e9ecef; color: #555; padding: 28px; text-align: center; font: 600 16px Arial; }
+.elementor-section { position: relative; }
+.elementor-section .elementor-container { display: flex; margin: 0 auto; position: relative; max-width: var(--cw, 1140px); }
+.elementor-inner-section .elementor-container { max-width: none; }
+.elementor-column { position: relative; min-height: 1px; display: flex; width: var(--w); }
+.elementor-col-100 { width: 100%; }
+.elementor-widget-wrap { position: relative; width: 100%; flex-wrap: wrap; align-content: flex-start; display: flex; padding: 10px; }
+.elementor-widget { position: relative; width: 100%; }
+.elementor-widget:not(:last-child) { margin-bottom: 20px; }
+.elementor-heading-title { padding: 0; margin: 0; line-height: 1; font-family: Roboto, Arial; color: #6ec1e4; font-weight: 600; }
+.elementor-widget-text-editor { color: #7a7a7a; font-family: Roboto, Arial; }
+.elementor-button { display: inline-block; line-height: 1; background: #69727d; font-size: 15px; padding: 12px 24px; border-radius: 3px; color: #fff; text-align: center; text-decoration: none; }
+.elementor-align-justify .elementor-button { width: 100%; }
+.elementor-button-content-wrapper { display: flex; justify-content: center; gap: 5px; }
+.elementor-icon-list-items { list-style: none; margin: 0; padding: 0; }
+.elementor-icon-list-item { display: flex; align-items: center; }
+.elementor-icon-list-items.elementor-inline-items { display: flex; flex-wrap: wrap; }
+.elementor-icon-list-icon i { width: 1.25em; font-size: 14px; }
+.elementor-icon-list-text { padding-left: 5px; }
+.elementor-position-left .elementor-icon-box-wrapper { display: flex; text-align: left; }
+.elementor-icon-box-icon { margin-right: 15px; }
+.elementor-icon { display: inline-block; font-size: 50px; color: #69727d; text-align: center; line-height: 1; }
+.elementor-toggle .elementor-tab-title { font-weight: 700; line-height: 1; padding: 15px; border-bottom: 1px solid #d5d8dc; cursor: pointer; }
+.elementor-toggle .elementor-tab-title .elementor-toggle-icon { display: inline-block; width: 1em; }
+.elementor-toggle .elementor-tab-title .elementor-toggle-icon-right { float: right; text-align: right; }
+.elementor-toggle .elementor-tab-title .elementor-toggle-icon-opened { display: none; }
+.elementor-toggle .elementor-tab-title.elementor-active .elementor-toggle-icon-opened { display: block; }
+.elementor-toggle .elementor-tab-title.elementor-active .elementor-toggle-icon-closed { display: none; }
+.elementor-toggle .elementor-tab-content { padding: 15px; border-bottom: 1px solid #d5d8dc; display: none; }
+@media (max-width: 1024px) { .elementor-column[style*="--tw"] { width: var(--tw); } .elementor-container { flex-wrap: wrap; } }
+@media (max-width: 767px) { .elementor-column { width: 100% !important; } .elementor-container { flex-wrap: wrap; } }
