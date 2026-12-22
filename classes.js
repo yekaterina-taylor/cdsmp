@@ -10,7 +10,7 @@
 
 const SITE_CONFIG = {
   // Paste your Google Apps Script web app URL here (ends in /exec).
-  SCRIPT_URL: 'PASTE_YOUR_WEB_APP_URL_HERE',
+  SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbweUqoYnCQnxIcGo9lW5eNA4Fz4WbuoypAA1eEh6sKFpTS02G7_m7jIWw3mfFUOTEGd/exec',
 };
 
 const CLASSES = [
