@@ -55,4 +55,4 @@ If you change the design (`index.html` or `styles.css`), run `python3 tools/buil
 ---
 
 Monitor My Health is a Connecticut-based 501(c)(3) nonprofit providing evidence-based health promotion services for families across Connecticut.
-Questions: (203) 361-6642 · Portia.Howard@monitormyhealth.org
+Questions: (203) 361-6642 · cdsmp@monitormyhealth.org
